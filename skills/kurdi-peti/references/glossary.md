@@ -51,10 +51,12 @@
 | ئیحتیجاج | ناڕەزایی | protest, objection | Protest, Einspruch | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیحتیراق، احتراق | سووتان | combustion, burning | Verbrennung | عەرەبی | توند (پێداچوونەوە) |
 | ئیحتیرام | ڕێز | respect | Respekt, Achtung | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئیحتیفال، احتفال | ئاهەنگ |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیحتیلال | داگیرکاری | occupation | Besatzung, Besetzung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیحتیمال | لەوانەیە، ئەگەر | probability, possibility, maybe, perhaps | Wahrscheinlichkeit, Möglichkeit, vielleicht | عەرەبی | هەمیشە |
 | ئیحتیکار | یەکدەستی | monopoly | Monopol | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیحسا، احصاء، احصائیە | ئامار | statistics | Statistik | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئیحسائات، احصائیات | ئامار |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیحساس | هەست | feeling, sensation, sense | Gefühl, Empfindung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیحسان | چاکە | kindness, good deed, charity | Güte, Wohltat | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیحصائیات، ئیحسائیات | ئامار | statistics | Statistik | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -82,6 +84,7 @@
 | ئیزائە، اضاءة | ڕووناکی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیزاحات، ئیزاح | ڕوونکردنەوە | explanation, clarification | Erklärung, Erläuterung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیزاعە | ئێزگە | radio, radio station, broadcast | Rundfunk, Radio, Sender | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئیزافی، اضافی | زیادە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیزافە | زیادکردن | add, addition | hinzufügen, Ergänzung | عەرەبی | هەمیشە |
 | ئیزتیراب، اضطراب، ئیزدیراب | تێکچوون |  |  | عەرەبی | توند (پێداچوونەوە) |
 | ئیزن، اذن | مۆڵەت | permission, leave, permit | Erlaubnis, Genehmigung, Urlaub | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -96,6 +99,8 @@
 | ئیستدلال | بەڵگەهێنان | reasoning, argumentation | Argumentation, Schlussfolgerung, Beweisführung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستراحەت | پشوو، ئارامگیری | rest, break, relaxation | Ruhe, Pause, Erholung | عەرەبی | توند (پێداچوونەوە) |
 | ئیستقلال | سەربەخۆیی | independence | Unabhängigkeit | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئیستهداف، استهداف | ئامانجگرتن |  |  | عەرەبی | توند (پێداچوونەوە) |
+| ئیستهلاک، استهلاک | خەرجکردن |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیئناف، استئناف | پێداچوونەوە | appeal, review | Berufung, Revision | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیبداد | زۆرداری |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیبدال، استبدال، ئیستبدال | گۆڕین |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -125,11 +130,13 @@
 | ئیستیقلال | سەربەخۆیی | independence | Unabhängigkeit | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیلا، ئیستیلاء | داگیرکردن | seizure, conquest, occupation | Eroberung, Besetzung, Inbesitznahme | عەرەبی | توند (پێداچوونەوە) |
 | ئیستیلام، استلام | وەرگرتن | receipt, receive | Empfang, empfangen, erhalten | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئیستیمارە، استمارة | فۆرم |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیمرار | بەردەوامی | continuity, continuation | Kontinuität, Fortsetzung, Beständigkeit | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستینتاج | دەرئەنجام | conclusion, inference, result | Schlussfolgerung, Folgerung, Ergebnis | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیهزا | گاڵتەپێکردن | mockery, ridicule | Spott, Verspottung, verspotten | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیهلاک | بەکاربردن | consumption | Verbrauch, Konsum | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیستیکشاف | دۆزینەوە | discovery, exploration | Entdeckung, Erkundung | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئیسدار، اصدار | وەشان |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیسراف | بەفیڕۆدان | waste, extravagance | Verschwendung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیسعاف | فریاگوزاری | ambulance, first aid, emergency service | Krankenwagen, Erste Hilfe, Rettungsdienst | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیسلاح | چاکسازی | reform, correction | Reform, Verbesserung | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -148,6 +155,7 @@
 | ئیشعار، اشعار | ئاگاداری | notice, notification | Mitteilung, Benachrichtigung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیشعاع، اشعاع | تیشک |  |  | عەرەبی | توند (پێداچوونەوە) |
 | ئیشکال، اشکال | کێشە | problem, issue, difficulty | Problem, Schwierigkeit | عەرەبی | توند (پێداچوونەوە) |
+| ئیشیعاع | تیشکدان |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیصدار | بڵاوکردنەوە | publication, release, issue | Herausgabe, Veröffentlichung | عەرەبی | توند (پێداچوونەوە) |
 | ئیعادە | دووبارەکردنەوە | repetition, repeat, return | Wiederholung, wiederholen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئیعانە | یارمەتی | aid, help, assistance | Hilfe, Unterstützung | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -212,6 +220,7 @@
 | ئینتیقام | تۆڵە | revenge, vengeance | Rache | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئینتیها | کۆتایی | end, expiry, conclusion | Ende, Ablauf, Abschluss | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئینتیهاک | پێشێلکردن | violation, breach | Verletzung, Verstoß | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئینتیهایی، انتهائی | کۆتایی |  |  | عەرەبی | توند (پێداچوونەوە) |
 | ئینحیاز، انحیاز، انحياز | لایەنگری | bias, partiality, alignment | Parteilichkeit, Voreingenommenheit, Parteinahme | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئینحیراف، انحراف | لادان | deviation, deflection, deviate | Abweichung, Ablenkung, abweichen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئینحیسار، انحصار | یەکدەستی | monopoly | Monopol | عەرەبی | توند (پێداچوونەوە) |
@@ -270,6 +279,7 @@
 | ئەغڵەبیەت، ئەکثەریەت | زۆرینە | majority | Mehrheit | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئەفقی، افقي | ئاسۆیی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئەقرەبا، ئەقاریب | خزمان | relatives | Verwandte | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ئەقلیم، اقلیم | هەرێم |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئەقەلیەت | کەمینە | minority | Minderheit | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ئەلان، ئاڵان | ئێستا | now | jetzt | عەرەبی | هەمیشە |
 | ئەلحان | ئاواز | melodies, tunes | Melodien | عەرەبی | توند (پێداچوونەوە) |
@@ -298,6 +308,7 @@
 | باحیس، باحث | توێژەر | researcher | Forscher | عەرەبی | هەمیشە (پێداچوونەوە) |
 | باعیس | هۆ | cause, reason | Ursache, Grund | عەرەبی | هەمیشە (پێداچوونەوە) |
 | باقی | ماوە، ئەوانی تر | remaining, rest, the others | übrig, Rest, die anderen | عەرەبی | هەمیشە (پێداچوونەوە) |
+| باقە، باقه | کۆمەڵە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | بالتاکید، بالتأكید، بالتائید | بێگومان |  |  | عەرەبی | توند (پێداچوونەوە) |
 | بالذات | بەتایبەتی | especially, in particular, specifically | besonders, insbesondere | عەرەبی | هەمیشە (پێداچوونەوە) |
 | بایع، بائع | فرۆشیار | seller, vendor | Verkäufer | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -331,7 +342,9 @@
 | بەرمەجیات | نەرمەکاڵا | software | Software | عەرەبی | هەمیشە (پێداچوونەوە) |
 | بەرمەجە، برمجة، بەرمەجه | بەرنامەسازی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | بەرودەت | ساردی | coldness, cold | Kälte | عەرەبی | هەمیشە (پێداچوونەوە) |
+| بەرید، برید | پۆستە |  |  | عەرەبی | توند (پێداچوونەوە) |
 | بەزاعە، بزاعە | کاڵا | goods, merchandise, commodity | Ware, Güter | عەرەبی | هەمیشە (پێداچوونەوە) |
+| بەسمە، بصمة | پەنجەمۆر |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | بەسیط، بسیط | سادە |  |  | عەرەبی | توند (پێداچوونەوە) |
 | بەشەر | مرۆڤ | human, human being | Mensch | عەرەبی | هەمیشە (پێداچوونەوە) |
 | بەشەریەت، بەشەرییەت، ئینسانیەت، ئینسانییەت | مرۆڤایەتی | humanity, mankind | Menschheit | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -415,6 +428,7 @@
 | تەجروبە، تەجرەبە | ئەزموون | experience, experiment | Erfahrung, Experiment | عەرەبی | هەمیشە |
 | تەجریبی، تجریبي، تجریبی | ئەزموونی | experimental, empirical | experimentell, empirisch | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەجریبە، تجربة | ئەزموون |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
+| تەجهیز، تجهیز | ئامادەکردن |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەجهیزات | کەرەستە | equipment | Ausrüstung, Ausstattung, Geräte | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەجەدود، تجدد | نوێبوونەوە | renewal, regeneration | Erneuerung, Regeneration | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەجەمع، تجمع | کۆبوونەوە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -461,6 +475,7 @@
 | تەرجەمە | وەرگێڕان | translation, translate | Übersetzung, übersetzen | عەرەبی | هەمیشە |
 | تەرح، طرح | لاکردنەوە، پێشنیار | subtraction, proposal, subtract | Subtraktion, Vorschlag, subtrahieren | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەرخان | تایبەتکردن | allocate, dedicate, assign | zuweisen, widmen, bereitstellen | عەرەبی | هەمیشە (پێداچوونەوە) |
+| تەرخیص، ترخیص | مۆڵەت |  |  | عەرەبی | توند (پێداچوونەوە) |
 | تەرد، طرد | دەرکردن |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەرسیب، ترسیب | دانیشتنەوە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەرفیع | بەرزکردنەوە | raise, promotion, elevation | Beförderung, Erhöhung, anheben | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -506,6 +521,7 @@
 | تەشخیص | دەستنیشانکردن | diagnosis, identification, diagnose | Diagnose, Feststellung, diagnostizieren | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەشریح، تەشریخ | شیکاری لەش | anatomy, dissection | Anatomie, Sektion | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەشریع | یاساسازی | legislation, lawmaking | Gesetzgebung | عەرەبی | توند (پێداچوونەوە) |
+| تەشغیل، تشغیل | بەکارخستن |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەشفیر | نهێنیکردن | encryption, encrypt | Verschlüsselung, verschlüsseln | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەشویق | هاندان | encouragement, encourage | Ermutigung, ermutigen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەشکیل | پێکهێنان | formation, form, establish | Bildung, bilden, gründen | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -537,6 +553,7 @@
 | تەعلیم | فێرکردن | teaching, education, teach | Unterricht, Lehre, lehren | عەرەبی | هەمیشە |
 | تەعلیمات | ڕێنمایی | instructions, guidelines, regulations | Anweisungen, Richtlinien, Anleitung | عەرەبی | هەمیشە |
 | تەعمیر | چاککردنەوە | repair, fix | reparieren, Reparatur | عەرەبی | هەمیشە (پێداچوونەوە) |
+| تەعمیرات، تعمیرات | چاککردنەوە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەعمیم، تعمیم | گشتیکردن | generalization, generalize, circular | Verallgemeinerung, verallgemeinern, Rundschreiben | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەعویز، تعویض | قەرەبوو |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەعویض | قەرەبووکردنەوە | compensation, indemnity | Entschädigung, Ausgleich | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -547,6 +564,7 @@
 | تەعەفون، تعفن | بۆگەنبوون | rot, decay, putrefaction | Fäulnis, Verwesung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەعەللوق، تەعەلوق | پەیوەندی | attachment, connection, relation | Bindung, Verbindung, Beziehung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەعەلوم، تەعەللوم | فێربوون | learning | Lernen | عەرەبی | هەمیشە (پێداچوونەوە) |
+| تەغتیە، تغطیة | داپۆشین |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەغزیە، تغذیة، تغذیه | خۆراک | nutrition, food, nourishment | Ernährung, Nahrung | عەرەبی | توند (پێداچوونەوە) |
 | تەغییر | گۆڕان | change, alteration | Änderung, Veränderung, Wandel | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەفاعل | کارلێک | interaction | Wechselwirkung, Interaktion | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -557,6 +575,7 @@
 | تەفسیر | ڕوونکردنەوە، لێکدانەوە | interpretation, explanation | Interpretation, Erklärung, Auslegung | عەرەبی | توند (پێداچوونەوە) |
 | تەفسیل، تەفاسیل | وردەکاری | detail | Detail, Einzelheit | عەرەبی | هەمیشە |
 | تەفسیلات، تەفصیلات | وردەکاری | details | Einzelheiten, Details | عەرەبی | هەمیشە (پێداچوونەوە) |
+| تەفعیل، تفعیل | چالاککردن |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەفکیر، تفکیر | بیرکردنەوە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەفەشی، تفشی | بڵاوبوونەوە |  |  | عەرەبی | توند (پێداچوونەوە) |
 | تەقازا | داوا | demand, request | Forderung, Anfrage, verlangen | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -627,6 +646,7 @@
 | تەوزیع | دابەشکردن | distribution, distribute | Verteilung, verteilen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەوسیع، توسیع | فراوانکردن | expansion, enlargement, expand | Erweiterung, Ausbau, erweitern | عەرەبی | توند (پێداچوونەوە) |
 | تەوسیق، توثیق | تۆمارکردن | documentation, recording | Dokumentation, Beurkundung | عەرەبی | هەمیشە (پێداچوونەوە) |
+| تەوسیل | گەیاندن |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەوضیح، توضیح | ڕوونکردنەوە | clarification, explanation | Erklärung, Erläuterung, Klarstellung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەوعیە، توعیة | هۆشیارکردنەوە |  |  | عەرەبی | توند (پێداچوونەوە) |
 | تەوقیع | واژۆ | signature, sign | Unterschrift, unterschreiben | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -641,6 +661,7 @@
 | تەکاسوور | زاوزێ | reproduction, multiplication, breeding | Fortpflanzung, Vermehrung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەکاموول | پەرەسەندن | evolution, development | Evolution, Entwicklung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەکرار | دووبارەکردنەوە | repetition, repeat | Wiederholung, wiederholen | عەرەبی | هەمیشە (پێداچوونەوە) |
+| تەکریم، تکریم | ڕێزگرتن |  |  | عەرەبی | توند (پێداچوونەوە) |
 | تەکسیف، تکثیف | چڕبوونەوە |  |  | عەرەبی | توند (پێداچوونەوە) |
 | تەکلیف | سپاردە | assignment, task, homework | Aufgabe, Auftrag, Hausaufgabe | عەرەبی | هەمیشە (پێداچوونەوە) |
 | تەکیف، تکیف | گونجان | adaptation, adjustment, adapt | Anpassung, anpassen | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -688,6 +709,7 @@
 | جەبەل، جبل | چیا | mountain | Berg | عەرەبی | هەمیشە (پێداچوونەوە) |
 | جەحیم | دۆزەخ | hell | Hölle | عەرەبی | هەمیشە (پێداچوونەوە) |
 | جەدول، جەدوال | خشتە | table, schedule | Tabelle, Plan | عەرەبی | هەمیشە (پێداچوونەوە) |
+| جەدوەل، جدول | خشتە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | جەدید | نوێ | new | neu | عەرەبی | هەمیشە (پێداچوونەوە) |
 | جەراحی، جراحی، جیراحی | نەشتەرگەری | surgery, surgical | Chirurgie, Operation, chirurgisch | عەرەبی | هەمیشە (پێداچوونەوە) |
 | جەرح | برین | wound, injury | Wunde, Verletzung | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -858,6 +880,7 @@
 | خاڵیص | پاک، بێگەرد | pure, sheer, unmixed | rein, pur, lauter | عەرەبی | توند (پێداچوونەوە) |
 | خسووسی، خوسووسی، خصوصی | تایبەت | private, special, particular | privat, besonders, speziell | عەرەبی | هەمیشە (پێداچوونەوە) |
 | خوسوسییە، خصوصیة | تایبەتێتی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
+| خوسوسیەت | تایبەتمەندی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | خوسوف، خسوف، خوسووف | مانگگرتن | lunar eclipse | Mondfinsternis | عەرەبی | توند (پێداچوونەوە) |
 | خوف | ترس | fear | Angst, Furcht | عەرەبی | توند (پێداچوونەوە) |
 | خولاسە | پوختە | summary | Zusammenfassung | عەرەبی | هەمیشە |
@@ -886,6 +909,7 @@
 | خەلیت، خلیط | تێکەڵ | mixture, mixed | Mischung, gemischt | عەرەبی | هەمیشە (پێداچوونەوە) |
 | خەلیج، خلیج | کەنداو | gulf, bay | Golf, Bucht | عەرەبی | هەمیشە (پێداچوونەوە) |
 | خەلیە، خلیە | خانە | cell | Zelle | عەرەبی | هەمیشە (پێداچوونەوە) |
+| خەلەل، خلل | کەموکوڕی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | خەندەق | چاڵ | trench, ditch, pit | Graben, Grube | عەرەبی | هەمیشە (پێداچوونەوە) |
 | خەوف | ترس | fear | Angst, Furcht | عەرەبی | هەمیشە (پێداچوونەوە) |
 | خەڵق، خەلق | گەل | people, nation | Volk, Leute | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -905,6 +929,7 @@
 | دوعا، دۆعا | نزا | prayer | Gebet, Bittgebet | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دونیا، دنیا | جیهان | world | Welt | عەرەبی | توند |
 | دوهوون، دوهون | چەوری | fat, grease | Fett | عەرەبی | هەمیشە (پێداچوونەوە) |
+| دۆرە، دورة | خول |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دیراسە، دیراسات | توێژینەوە | study, research | Studie, Forschung, Studium | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دیفاع | بەرگری | defense | Verteidigung, Abwehr | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دیققەت، دیقەت | سەرنج | attention, notice, care | Aufmerksamkeit, Achtung, Sorgfalt | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -924,9 +949,11 @@
 | دەقیق | ورد | precise, accurate, exact | genau, präzise | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دەقیقە | خولەک | minute | Minute | عەرەبی | هەمیشە |
 | دەقیقەن | بە وردی، ڕێک | exactly, precisely | genau, präzise | عەرەبی | هەمیشە (پێداچوونەوە) |
+| دەقەت، دقة | وردی |  |  | عەرەبی | توند (پێداچوونەوە) |
 | دەلال، دلال | ناوبژیوان | broker, middleman, agent | Makler, Vermittler | عەرەبی | توند (پێداچوونەوە) |
 | دەلالە، دلالة | واتاناسی | semantics, meaning | Semantik, Bedeutung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دەلیل، دلیل | بەڵگە | evidence, proof, guide | Beweis, Beleg, Nachweis | عەرەبی | هەمیشە (پێداچوونەوە) |
+| دەمج، دمج | یەکخستن |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دەمعە | فرمێسک | tear | Träne | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دەوا | دەرمان | medicine, medication, drug | Medikament, Arznei, Medizin | عەرەبی | هەمیشە (پێداچوونەوە) |
 | دەوام | ئامادەبوون | attendance, working hours | Anwesenheit, Arbeitszeit, Dienst | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -944,6 +971,7 @@
 | رەمل، رمل | خۆڵەمێش | sand | Sand | عەرەبی | هەمیشە (پێداچوونەوە) |
 | رەهن | گرەوی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | زاتیە، ذاتية، زاتیەت | کەسیانەیی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
+| زارع | جوتیار |  |  | عەرەبی | توند (پێداچوونەوە) |
 | زاویة، زاویه | گۆشە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | زاویە | گۆشە | angle, corner | Winkel, Ecke | عەرەبی | هەمیشە (پێداچوونەوە) |
 | زاکیرە | بیرگە | memory | Speicher, Gedächtnis | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -956,6 +984,7 @@
 | زیلزال، زلزال | بومەلەرزه | earthquake | Erdbeben | عەرەبی | هەمیشە (پێداچوونەوە) |
 | زیمادە، ضمادة | برینپۆش |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | زەباب، ضباب | تەم | fog, mist | Nebel | عەرەبی | هەمیشە (پێداچوونەوە) |
+| زەبت، ضبط | تۆمار |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | زەحایا، ضحایا | قوربانیان |  |  | عەرەبی | توند (پێداچوونەوە) |
 | زەحمەت | ئەستەم، ماندووبوون | difficult, hard, trouble | schwierig, schwer, Mühe | عەرەبی | هەمیشە |
 | زەحیە، ضحیة | قوربانی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1032,6 +1061,7 @@
 | سیادەت، سیادە | سەروەری | sovereignty | Souveränität, Hoheit | عەرەبی | توند (پێداچوونەوە) |
 | سیاسی | ڕامیاری | political, politician | politisch, Politiker | عەرەبی | توند (پێداچوونەوە) |
 | سیاسەت | ڕامیاری | politics, policy | Politik | عەرەبی | توند |
+| سیانە، صیانة، سیانەت | چاودێری |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | سیجل، سجل | تۆمار | register, record | Register, Verzeichnis | عەرەبی | هەمیشە (پێداچوونەوە) |
 | سیجن، سجن | زیندان |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | سیححەت، سیحەت | تەندروستی | health | Gesundheit | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1096,6 +1126,7 @@
 | سەقیم | نەخۆش | sick, ill | krank | عەرەبی | هەمیشە (پێداچوونەوە) |
 | سەقەت | پەککەوتە | disabled, handicapped, crippled | behindert, versehrt | عەرەبی | هەمیشە (پێداچوونەوە) |
 | سەلات، سەڵات، سلاة، نەماز | نوێژ | prayer | Gebet | عەرەبی | توند (پێداچوونەوە) |
+| سەلاجە، ثلاجة | ساردکەرەوە |  |  | عەرەبی | توند (پێداچوونەوە) |
 | سەلتا، سولتا | دەسەڵات |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | سەلج، ثلج | بەفر | snow | Schnee | عەرەبی | توند (پێداچوونەوە) |
 | سەلیقە | چێژ | taste, flair | Geschmack, Gespür | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1140,6 +1171,7 @@
 | شیریان | خوێنبەر | artery | Arterie, Schlagader | عەرەبی | هەمیشە (پێداچوونەوە) |
 | شیعر، شێعر، شعر | هۆنراوە، هەڵبەست | poetry, poem | Gedicht, Dichtung, Poesie | عەرەبی | توند (پێداچوونەوە) |
 | شیفا | چاکبوونەوە | recovery, healing, cure | Genesung, Heilung | عەرەبی | هەمیشە (پێداچوونەوە) |
+| شیفرە، شیفرا | هێما |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | شیوعی، شیووعی، شیوعیی، شیووعیی | کۆمۆنیستی | communist | kommunistisch | عەرەبی | هەمیشە (پێداچوونەوە) |
 | شەباب | گەنجان | youth, young people | Jugend, Jugendliche | عەرەبی | هەمیشە (پێداچوونەوە) |
 | شەبەکە، شبکە | تۆڕ | network | Netzwerk, Netz | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1274,6 +1306,7 @@
 | عەسکەر | سەرباز، لەشکر | soldier, army | Soldat, Armee, Heer | عەرەبی | هەمیشە (پێداچوونەوە) |
 | عەسکەری | سەربازی | military | militärisch, Militär | عەرەبی | هەمیشە (پێداچوونەوە) |
 | عەسەب، عصب | دەمار | nerve | Nerv | عەرەبی | هەمیشە (پێداچوونەوە) |
+| عەسەل | هەنگوین |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | عەشق، عیشق، عشق | ئەوین، خۆشەویستی | love | Liebe | عەرەبی | توند (پێداچوونەوە) |
 | عەشوائی | هەڕەمەکی | random, haphazard | zufällig, willkürlich | عەرەبی | هەمیشە (پێداچوونەوە) |
 | عەشیرەت، عەشرەت، عەشائیر، عەشایر | هۆز | tribe, clan | Stamm, Sippe | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1408,6 +1441,7 @@
 | فەوقەلعادە | نائاسایی | extraordinary, unusual, exceptional | außergewöhnlich, ungewöhnlich | عەرەبی | هەمیشە (پێداچوونەوە) |
 | فەیزان، فەیضان | لافاو | flood | Überschwemmung, Flut | عەرەبی | هەمیشە (پێداچوونەوە) |
 | قائیدە | یاسا، ڕێسا | rule, principle | Regel, Grundsatz | عەرەبی | هەمیشە (پێداچوونەوە) |
+| قابلیەت، قابلیة | توانا |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | قاتڵ | بکوژ | killer, murderer | Mörder | عەرەبی | هەمیشە (پێداچوونەوە) |
 | قارئ | خوێنەر | reader | Leser | عەرەبی | هەمیشە (پێداچوونەوە) |
 | قارە، قاره | کیشوەر | continent | Kontinent, Erdteil | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1533,6 +1567,7 @@
 | مزاح، مزاحی | شوخی | joke, humor, joking | Scherz, Witz, Spaß | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مسافر | گەشتیار | traveler, passenger, tourist | Reisender, Fahrgast, Tourist | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مستەشفا، مستشفی، مستشفى | نەخۆشخانە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
+| مستەوا، مستوی | ئاست |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مشتەری، موشتەری | کڕیار | customer, client, buyer | Kunde, Käufer | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مشەخەس، مشخس، مشخص | دیاریکراو | specified, designated, particular | bestimmt, festgelegt | عەرەبی | توند (پێداچوونەوە) |
 | مطبعە، مطبعه، مطبعة | چاپخانە | printing house, printing press | Druckerei | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1632,6 +1667,7 @@
 | موراجەعە | پێداچوونەوە | review, revision, consultation | Überprüfung, Durchsicht | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موراسیل | پەیامنێر | correspondent, reporter | Korrespondent, Reporter | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موراقیب | چاودێر | observer, monitor, supervisor | Beobachter, Aufseher | عەرەبی | هەمیشە (پێداچوونەوە) |
+| موراقەبە | چاودێری |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موربا، مربع | چوارگۆشە | square | Quadrat, Viereck | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موربەع | چوارگۆشە | square | Quadrat | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موردیف، مردیف، مرادف | هاوواتا | synonym | Synonym | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1640,6 +1676,7 @@
 | مورووەت، مروەت | جوامێری | chivalry, generosity, magnanimity | Großmut, Edelmut, Ritterlichkeit | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مورەخەس، موڕەخەس | مۆڵەتدراو | licensed, authorized, on leave | lizenziert, genehmigt, befugt | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موزاهەرە | خۆپیشاندان | demonstration, protest | Demonstration, Kundgebung | عەرەبی | هەمیشە (پێداچوونەوە) |
+| موزاکەرات، مذاکرات | وتووێژ |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موزاکەرە | وتووێژ، دانوستان | negotiation, discussion, talks | Verhandlung, Gespräch | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موزدەحیم، مزدحم | قەرەباڵغ |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موزدەوەج | دووانی | double, dual, binary | doppelt | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1735,6 +1772,8 @@
 | موقارەنە | بەراوردکردن | comparison, compare | Vergleich, vergleichen | عەرەبی | هەمیشە |
 | موقاومە | بەرخودان |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موقاومەت، مقاومەت | بەرخۆدان | resistance | Widerstand | عەرەبی | هەمیشە (پێداچوونەوە) |
+| موقاویل، مقاول | پەیمانکار |  |  | عەرەبی | توند (پێداچوونەوە) |
+| موقاوەلە، مقاولة | گرێبەست |  |  | عەرەبی | توند (پێداچوونەوە) |
 | موقاوەمەت، موقاوەمە | خۆڕاگری | resistance, endurance | Widerstand, Durchhaltevermögen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موقایسە | بەراورد | comparison | Vergleich | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موقتەدا | پێشەوا | leader, imam, role model | Vorbild, Führer, Vorbeter | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1753,6 +1792,7 @@
 | مومەریز | پەرستار | nurse | Krankenpfleger, Krankenschwester, Pflegekraft | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مونازەرە | گفتوگۆ | debate, discussion | Debatte, Diskussion | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موناسیب، موناسب | گونجاو | suitable, appropriate | passend, geeignet, angemessen | عەرەبی | هەمیشە (پێداچوونەوە) |
+| موناسەبە، مناسبة | بۆنە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موناسەبەت، مناسەبەت | بۆنە | occasion, event | Anlass, Gelegenheit | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مونافق، موناپیق، منافق | دووڕوو | hypocrite, two-faced | Heuchler, falsch | عەرەبی | توند (پێداچوونەوە) |
 | مونافەسە، مونافسە، منافسة | ڕکابەری، پێشبڕکێ | competition, rivalry | Wettbewerb, Konkurrenz | عەرەبی | توند (پێداچوونەوە) |
@@ -1793,11 +1833,14 @@
 | موڵاحیزە، ملاحظة | تێبینی | remark, note, observation | Bemerkung, Anmerkung, Beobachtung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موڵاحەزە | تێبینی | observation, note, remark | Beobachtung, Bemerkung, Anmerkung | عەرەبی | هەمیشە (پێداچوونەوە) |
 | موڵاقات | چاوپێکەوتن | meeting, interview, audience | Treffen, Begegnung, Unterredung | عەرەبی | هەمیشە (پێداچوونەوە) |
+| مۆتەمەر، مؤتمر | کۆنفرانس |  |  | عەرەبی | توند (پێداچوونەوە) |
 | مۆجە، موجة | شەپۆل | wave | Welle | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مۆحتەرەم، محترم | ڕێزدار | respected, dear, honorable | geehrt, verehrt, sehr geehrte | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مۆسیقار | ئاوازساز | composer, musician | Komponist, Musiker | عەرەبی | توند (پێداچوونەوە) |
+| مۆعید، موعد | وادە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مۆناعە | بەرگری |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مۆنتەزەم، منتەزم | ڕێکخراو | organized, regular, orderly | geordnet, regelmäßig, organisiert | عەرەبی | توند (پێداچوونەوە) |
+| مۆکایف، مکیف | هەواسازی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | میحنەت | ئازار، چەرمەسەری | hardship, suffering, ordeal | Leid, Not, Mühsal | عەرەبی | هەمیشە (پێداچوونەوە) |
 | میحوەر | تەوەر |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | میحیط | چواردەوری | perimeter, surroundings, environment | Umfang, Umgebung, Umwelt | عەرەبی | توند (پێداچوونەوە) |
@@ -1888,6 +1931,7 @@
 | مەراق | خولیا | passion, obsession, hobby | Leidenschaft, Hobby | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەرحووم، مەرحوم | کۆچکردوو | deceased, late | verstorben, selig | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەرحەبا | بەخێربێیت | welcome, hello | willkommen, hallo | عەرەبی | هەمیشە (پێداچوونەوە) |
+| مەرحەلە، مرحلة، مەراحل | قۆناغ |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەرحەمەت | بەزەیی، دڵۆڤانی | mercy, compassion | Barmherzigkeit, Mitleid, Erbarmen | عەرەبی | توند (پێداچوونەوە) |
 | مەرسووم، مرسوم | فەرمان | decree, order | Erlass, Dekret, Befehl | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەرض، مرض | نەخۆشی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1982,6 +2026,7 @@
 | مەنع | ڕێگری | prevention, obstruction, prohibition | Verhinderung, Verbot, Hindernis | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەنفەعەت | سوود | benefit, profit, use | Nutzen, Vorteil, Gewinn | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەنهەج | ڕێباز | method, curriculum, approach | Methode, Lehrplan, Ansatz | عەرەبی | هەمیشە (پێداچوونەوە) |
+| مەهارە، مهارة | لێهاتووی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەوت | مردن | death | Tod | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەوجوودات | بوونەوەران | beings, creatures | Lebewesen, Geschöpfe, Wesen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەوجە | شەپۆل |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -1991,6 +2036,7 @@
 | مەوقووف، مەوقوف | وەستاو | suspended, stopped, detained | eingestellt, angehalten, festgenommen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەوقیع | شوێن | location, place, site | Standort, Ort, Stelle | عەرەبی | هەمیشە (پێداچوونەوە) |
 | مەوهیبە، موهیبە، موهبة | بەهرە | talent, gift | Talent, Begabung | عەرەبی | هەمیشە (پێداچوونەوە) |
+| مەڕووحە، مروحة | پەڕۆکە |  |  | عەرەبی | توند (پێداچوونەوە) |
 | مەکان | شوێن | place, location | Ort, Platz | عەرەبی | هەمیشە |
 | مەکتەب | قوتابخانە | school | Schule | عەرەبی | هەمیشە |
 | مەکتەبە | پەڕتووکخانە | library | Bibliothek, Bücherei | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -2022,6 +2068,7 @@
 | نوقسان | کەموکوڕی | defect, deficiency, shortcoming | Mangel, Defekt | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نومو | گەشە | growth | Wachstum | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نۆبەت، نوبەت | دەور | turn, shift | Reihe, Schicht, Turnus | عەرەبی | هەمیشە (پێداچوونەوە) |
+| نۆعیەت | چۆنیەتی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نیابە، نیابة، نیابه | دادسوز |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نیحافە، نحافة، نحافه | لاوازی |  |  | عەرەبی | توند (پێداچوونەوە) |
 | نیزاع | ناکۆکی | dispute, conflict | Streit, Konflikt | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -2079,6 +2126,7 @@
 | نەقڵ | گواستنەوە | transfer, transport, transportation | Übertragung, Transport, übertragen | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نەقیض، نقیض | پێچەوانە | opposite, antonym, contrary | Gegenteil, Gegensatz | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نەهر | ڕووبار | river | Fluss | عەرەبی | توند (پێداچوونەوە) |
+| نەواحی، نواحی | دەوروبەر |  |  | عەرەبی | توند (پێداچوونەوە) |
 | نەواه | ناوک | nucleus, core | Kern, Zellkern, Atomkern | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نەواە، نواة، نەواة | ناوکە | nucleus, kernel, core | Kern, Zellkern | عەرەبی | هەمیشە (پێداچوونەوە) |
 | نەوع | جۆر | type, kind, sort | Art, Typ, Sorte | عەرەبی | هەمیشە |
@@ -2116,6 +2164,7 @@
 | وعی | ئاگایی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | وفیات | مردنەکان | deaths, fatalities | Todesfälle, Todesopfer | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ولادەت، ویلادەت | لەدایکبوون | birth | Geburt | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ولایەت، ولایە | پارێزگا |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ووجوود | بوون | existence, being | Existenz, Dasein | عەرەبی | توند (پێداچوونەوە) |
 | ووحدە | یەکگرتوویی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ویسعەت | فراوانی | breadth, width, spaciousness | Weite, Breite, Ausdehnung | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -2134,10 +2183,12 @@
 | وەحشەت | ترس، دڵەڕاوکێ | terror, horror, dread | Schrecken, Grauen, Angst | عەرەبی | توند (پێداچوونەوە) |
 | وەخت، وەقت | کات | time | Zeit | عەرەبی | هەمیشە |
 | وەراسەت، وراسەت | میراتگری | heredity, inheritance | Vererbung, Erbe | عەرەبی | هەمیشە (پێداچوونەوە) |
+| وەرشە، ورشة | کارگا |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | وەرید | وڕگ | vein | Vene | عەرەبی | هەمیشە (پێداچوونەوە) |
 | وەرەقە | پەڕە | sheet, page, paper | Blatt, Seite, Zettel | عەرەبی | هەمیشە (پێداچوونەوە) |
 | وەرەم | هەڵک | swelling, tumor | Schwellung, Tumor | عەرەبی | هەمیشە (پێداچوونەوە) |
 | وەزع، وەزعییەت | بارودۆخ | situation, state of affairs | Lage, Situation | عەرەبی | هەمیشە (پێداچوونەوە) |
+| وەزعیەت، وضعیت | دۆخ |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | وەزمە، وذمة | ئاوسان |  |  | عەرەبی | توند (پێداچوونەوە) |
 | وەزن | کێش | weight | Gewicht | عەرەبی | هەمیشە (پێداچوونەوە) |
 | وەزیفە | ئەرک | duty, task, job | Pflicht, Aufgabe, Stelle | عەرەبی | هەمیشە (پێداچوونەوە) |
@@ -2191,12 +2242,14 @@
 | ڕەئیس | سەرۆک | president, chairman, head | Präsident, Vorsitzender, Leiter | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەبح | قازانج | profit, gain | Gewinn, Profit | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەبو، ربو | هەناسەتەنگی |  |  | عەرەبی | توند (پێداچوونەوە) |
+| ڕەتووبەت | تەڕی |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەحمەت، ڕەحم | بەزەیی | mercy, compassion | Barmherzigkeit, Mitleid, Gnade | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەزیلەت، رذیلة | خراپی |  |  | عەرەبی | توند (پێداچوونەوە) |
 | ڕەساس، رصاص | قورقوشم | lead | Blei | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەسد، رصد | چاودێریکردن |  |  | عەرەبی | توند (پێداچوونەوە) |
 | ڕەسسام، ڕەسام | نیگارکێش | painter | Maler | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەسمی | فەرمی | official, formal | offiziell, förmlich | عەرەبی | هەمیشە (پێداچوونەوە) |
+| ڕەسید، رصید | پاشماوە |  |  | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەعد، رعد | هورهورە | thunder | Donner | عەرەبی | هەمیشە (پێداچوونەوە) |
 | ڕەعیەت، ڕەعییەت | گەل، هاوڵاتییان | subjects, citizens, people | Untertanen, Bürger, Volk | عەرەبی | توند (پێداچوونەوە) |
 | ڕەغبەت | حەز، ئارەزوو | desire, wish, interest | Wunsch, Verlangen, Lust | عەرەبی | توند (پێداچوونەوە) |
@@ -2555,6 +2608,7 @@
 | ئابلوقە، ئابڵوقە | گەمارۆ | siege, blockade | Belagerung, Blockade | تورکی | هەمیشە (پێداچوونەوە) |
 | ئیش | کار | work, job | Arbeit | تورکی | هەمیشە |
 | بوش | بەتاڵ | empty, vacant | leer, frei | تورکی | توند (پێداچوونەوە) |
+| بەیرەق | ئاڵا |  |  | تورکی | هەمیشە (پێداچوونەوە) |
 | تاقم | دەستە | set, team, crew, group | Satz, Team, Mannschaft, Gruppe | تورکی | هەمیشە (پێداچوونەوە) |
 | خەستە | ماندوو | tired, exhausted | müde, erschöpft | تورکی | هەمیشە (پێداچوونەوە) |
 | دۆغرو، دوغرو | ڕاستەڕاست | straight, directly, honest | geradeaus, direkt, ehrlich | تورکی | هەمیشە (پێداچوونەوە) |
