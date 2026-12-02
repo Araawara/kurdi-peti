@@ -1,0 +1,20 @@
+عارض||نیشانە|core|ar|wiki
+مودەووەر||خڕ|core|ar|wiki
+مووەفەق||سەرکەوتوو|core|ar|wiki
+تەعەهود||پابەندبوون|core|ar|wiki
+موتڵەقەن||بە تەواوی|core|ar|wiki
+تەعمیرات||چاکسازی|core|ar|wiki
+عوبوور||پەڕینەوە|core|ar|wiki
+قەسوەت||دڵڕەقی|core|ar|wiki
+تەقویە||بەهێزکردن|core|ar|wiki
+مەجڕووح||بریندار|core|ar|wiki
+نیسبەن|نسبیا|بەڕێژەیی|core|ar|knowledge
+ئیستینباط|استنباط|دەرهێنان|core|ar|knowledge
+تەسەوور|تصور|وێنا|core|ar|knowledge
+دەین|دین,دين|وام|core|ar|knowledge
+موساهیم|مساهم|بەشدار|core|ar|knowledge
+ئیحتیلال|احتلال|داگیرکردن|core|ar|knowledge
+حەزارە|حضارە,حضارة|شارستانیەت|core|ar|knowledge
+ئیحتیجاز|احتجاز|بەندکردن|core|ar|knowledge
+واجهە|واجهة|ڕووکار|core|ar|knowledge
+حیزانە|حەزانە,حضانە|سەرپەرشتی|core|ar|knowledge
