@@ -1,0 +1,16 @@
+عەزم|عظم|ئێسک|core|ar|wiki
+ئوزن|أذن,ئەزن|گوێ|core|ar|wiki
+کەتف|کتف|شان|core|ar|wiki
+ڕوکبە|رکبة,ڕکبە|چۆک|core|ar|wiki
+کەعب|کعب|پاژنە|core|ar|wiki
+حاجیب|حاجب|برۆ|core|ar|wiki
+جیفن|جفن|پێڵوو|core|ar|wiki
+شەفە|شفة,شفه|لێو|core|ar|wiki
+فەخز|فخذ|ڕان|core|ar|wiki
+شەعر|شعر|پرچ|core|ar|wiki
+زووفر|ظفر|نینۆک|core|ar|wiki
+ئەرق|أرق,ئارق|بێخەوی|strict|ar|wiki
+ڕەقەبە|رقبة|مل|core|ar|wiki
+ساعید|ساعد|باسک|core|ar|wiki
+بەتن|بطن|سک|core|ar|wiki
+سەدر|صدر|سنگ|core|ar|wiki
