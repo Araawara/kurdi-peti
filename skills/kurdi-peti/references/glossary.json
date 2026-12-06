@@ -2986,6 +2986,27 @@
     {"loan": "جەزاب", "variants": [], "origin": "ar", "pure": ["ڕاکێش"], "level": "core", "source": "common", "review": true},
     {"loan": "مونفەرید", "variants": ["منفرد"], "origin": "ar", "pure": ["تاک"], "level": "core", "source": "common", "review": true},
     {"loan": "لوقتە", "variants": [], "origin": "ar", "pure": ["وێنە"], "level": "core", "source": "common", "review": true},
-    {"loan": "نەمودەج", "variants": [], "origin": "ar", "pure": ["نموونە"], "level": "core", "source": "common", "review": true}
+    {"loan": "نەمودەج", "variants": [], "origin": "ar", "pure": ["نموونە"], "level": "core", "source": "common", "review": true},
+    {"loan": "مەحزەر", "variants": ["محزر"], "origin": "ar", "pure": ["تۆمار"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "ئیتیفاقییە", "variants": ["اتفاقیة"], "origin": "ar", "pure": ["ڕێکەوتننامە"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "موتەرجم", "variants": ["مترجم"], "origin": "ar", "pure": ["وەرگێڕ"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "حەساسییە", "variants": ["حساسیة"], "origin": "ar", "pure": ["هەستیاری"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "میلعەب", "variants": ["ملعب"], "origin": "ar", "pure": ["یاریگا"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "حەلق", "variants": ["حلق"], "origin": "ar", "pure": ["گەروو"], "level": "strict", "source": "knowledge", "review": true, "exact": true},
+    {"loan": "کەلیە", "variants": ["کلیة"], "origin": "ar", "pure": ["گوێرچکە"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "مەفسیل", "variants": ["مفسیل"], "origin": "ar", "pure": ["جومگە"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "غوزروف", "variants": ["غضروف", "غەزروف"], "origin": "ar", "pure": ["کەلەگۆش"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "میعادەلە", "variants": ["میعادەله"], "origin": "ar", "pure": ["یەکسانی"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "غابا", "variants": ["غابة", "غابه"], "origin": "ar", "pure": ["دارستان"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "واجها", "variants": ["واجهه"], "origin": "ar", "pure": ["ڕووکار"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "قامۆس", "variants": ["قاموز"], "origin": "ar", "pure": ["فەرهەنگ"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "ئینقراز", "variants": ["انقراض", "ئینقراض"], "origin": "ar", "pure": ["لەناوچوون"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "موتەسەفیح", "variants": ["متصفح"], "origin": "ar", "pure": ["گەڕۆک"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "رەمز", "variants": [], "origin": "ar", "pure": ["نیشانە"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "موستەنەد", "variants": ["مستند"], "origin": "ar", "pure": ["بەڵگەنامە"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "تەرشیح", "variants": ["ترشیح"], "origin": "ar", "pure": ["نامزەدکردن"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "موزیب", "variants": ["مذیب"], "origin": "ar", "pure": ["توێنەر"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "تەبلور", "variants": [], "origin": "ar", "pure": ["بلوربوون"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "تەئاکول", "variants": ["تاکل", "تآکل"], "origin": "ar", "pure": ["زنگبوون"], "level": "strict", "source": "knowledge", "review": true}
   ]
 }

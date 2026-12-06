@@ -1,0 +1,3 @@
+موزیب|مذیب|توێنەر|strict|ar|knowledge
+تەبلور|تبلور|بلوربوون|strict|ar|knowledge
+تەئاکول|تاکل,تآکل|زنگبوون|strict|ar|knowledge

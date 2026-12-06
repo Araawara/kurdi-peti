@@ -1,0 +1,7 @@
+مەحزەر|محزر|تۆمار|core|ar|knowledge
+ئیتیفاقییە|ئیتفاقیە,اتفاقیة|ڕێکەوتننامە|core|ar|knowledge
+موتەرجم|مترجم|وەرگێڕ|core|ar|knowledge
+حەساسییە|حساسیة,حەساسیەت|هەستیاری|core|ar|knowledge
+میلعەب|ملعب|یاریگا|core|ar|knowledge
+تەحال|طحال,تحال|سپۆرز|strict|ar|knowledge
+حەلق|حلق|گەروو|strict|ar|knowledge

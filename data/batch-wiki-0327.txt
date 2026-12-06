@@ -1,0 +1,15 @@
+کەلیە|کلیە,کلیة|گوێرچکە|core|ar|knowledge
+مەفسیل|مفصل,مفسیل|جومگە|strict|ar|knowledge
+عەزەلە|عضلة,عەزەله|ماسولکە|core|ar|knowledge
+غوزروف|غضروف,غەزروف|کەلەگۆش|strict|ar|knowledge
+میعادەلە|معادلة,معادله,میعادەله|یەکسانی|strict|ar|knowledge
+غابا|غابة,غابه|دارستان|core|ar|knowledge
+واجها|واجهة,واجهه|ڕووکار|strict|ar|knowledge
+قامۆس|قاموس,قاموز|فەرهەنگ|core|ar|knowledge
+ئینقراز|انقراض,ئینقراض|لەناوچوون|core|ar|knowledge
+موتەسەفیح|متصفح|گەڕۆک|strict|ar|knowledge
+رەمز|رمز|نیشانە|core|ar|knowledge
+موستەنەد|مستند|بەڵگەنامە|core|ar|knowledge
+تەرشیح|ترشیح|نامزەدکردن|strict|ar|knowledge
+حەملە|حملة,حەمله|هەڵمەت|core|ar|knowledge
+ئیستیفتا|استفتاء,ئیستفتا|ڕاپرسی|core|ar|knowledge
