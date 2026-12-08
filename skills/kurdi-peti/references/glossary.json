@@ -3088,6 +3088,26 @@
     {"loan": "تەحەجور", "variants": ["تحجر"], "origin": "ar", "pure": ["بەردبوون"], "level": "core", "source": "knowledge", "review": true},
     {"loan": "بوورکان", "variants": [], "origin": "ar", "pure": ["گڕکان"], "level": "core", "source": "knowledge", "review": true},
     {"loan": "تەهنئە", "variants": ["تهنئة", "تهنئه"], "origin": "ar", "pure": ["پیرۆزبایی"], "level": "core", "source": "knowledge", "review": true},
-    {"loan": "تەعزیە", "variants": ["تعزیة", "تعزیه"], "origin": "ar", "pure": ["دڵنەوایی"], "level": "core", "source": "knowledge", "review": true}
+    {"loan": "تەعزیە", "variants": ["تعزیة", "تعزیه"], "origin": "ar", "pure": ["دڵنەوایی"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "مەجنوون", "variants": ["مجنون"], "origin": "ar", "pure": ["شێت"], "level": "core", "source": "common", "review": true},
+    {"loan": "ئیرهاق", "variants": ["ارهاق", "إرهاق"], "origin": "ar", "pure": ["ماندوویی"], "level": "core", "source": "common", "review": true},
+    {"loan": "دوار", "variants": [], "origin": "ar", "pure": ["سەرلێشوان"], "level": "core", "source": "common", "review": true},
+    {"loan": "غیزایی", "variants": ["غذائی"], "origin": "ar", "pure": ["خۆراکی"], "level": "core", "source": "common", "review": true},
+    {"loan": "نەزافە", "variants": ["نظافة"], "origin": "ar", "pure": ["خاوێنی"], "level": "core", "source": "common", "review": true},
+    {"loan": "تەنزیف", "variants": ["تنظیف"], "origin": "ar", "pure": ["خاوێنکردنەوە"], "level": "core", "source": "common", "review": true},
+    {"loan": "نەفسی", "variants": ["نفسی"], "origin": "ar", "pure": ["دەروونی"], "level": "core", "source": "common", "review": true},
+    {"loan": "ڕاحە", "variants": ["راحة", "راحه"], "origin": "ar", "pure": ["ئاسوودەیی"], "level": "core", "source": "common", "review": true, "exact": true},
+    {"loan": "کەشف", "variants": ["کشف"], "origin": "ar", "pure": ["پشکنین", "دۆزینەوە"], "level": "core", "source": "common", "review": true},
+    {"loan": "سالم", "variants": ["سالیم"], "origin": "ar", "pure": ["تەندروست"], "level": "core", "source": "common", "review": true},
+    {"loan": "کەمامە", "variants": ["كمامة"], "origin": "ar", "pure": ["ڕووپۆش"], "level": "core", "source": "common", "review": true},
+    {"loan": "عەکاز", "variants": ["عكاز"], "origin": "ar", "pure": ["گۆچان"], "level": "core", "source": "common", "review": true},
+    {"loan": "کەدمە", "variants": ["كدمة"], "origin": "ar", "pure": ["شینبوون"], "level": "core", "source": "common", "review": true},
+    {"loan": "سترێس", "variants": ["ستريس"], "origin": "en", "pure": ["گرژی"], "level": "core", "source": "common", "review": true},
+    {"loan": "ئەنیمیا", "variants": [], "origin": "en", "pure": ["کەمخوێنی"], "level": "core", "source": "common", "review": true},
+    {"loan": "ئینفیکشن", "variants": ["انفكشن"], "origin": "en", "pure": ["تووشبوون"], "level": "core", "source": "common", "review": true},
+    {"loan": "ئەلەرجی", "variants": ["الەرجی"], "origin": "en", "pure": ["هەستیاری"], "level": "core", "source": "common", "review": true},
+    {"loan": "ئامپول", "variants": ["آمپول"], "origin": "fa", "pure": ["دەرزی"], "level": "core", "source": "common", "review": true},
+    {"loan": "بیمارستان", "variants": [], "origin": "fa", "pure": ["نەخۆشخانە"], "level": "core", "source": "common", "review": true},
+    {"loan": "ئازمایشگە", "variants": ["ئازمایشگا", "آزمایشگاه"], "origin": "fa", "pure": ["تاقیگە"], "level": "core", "source": "common", "review": true}
   ]
 }
