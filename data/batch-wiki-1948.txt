@@ -1,0 +1,12 @@
+شکوا|شکوی|سکاڵا|core|ar|knowledge
+نیابەت|نیابة|دادستانی|core|ar|knowledge
+جونحە|جنحة,جنحه|تاوانی سووک|core|ar|knowledge
+میراس|میراث|میراتگری|core|ar|knowledge
+وەساطە|وساطة,وساطه|ناوبژیوانی|core|ar|knowledge
+تەسویە|تسویة,تسویه|چارەسەرکردن|core|ar|knowledge
+موسادیقە|مصادقة,مصادقه|پەسەندکردن|core|ar|knowledge
+تەنازول|تنازل|وازهێنان|core|ar|knowledge
+بوطلان|بطلان|پووچەڵی|strict|ar|knowledge
+تەقطیر|تقطیر|چۆڕاندن|core|ar|knowledge
+مورونە|مرونة,مرونه|نەرمی|core|ar|knowledge
+سەدیم|سدیم|تەم|strict|ar|knowledge
