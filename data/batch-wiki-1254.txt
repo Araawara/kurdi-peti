@@ -1,0 +1,14 @@
+جینایەت|جنایە,جنایەت|تاوان|core|ar|knowledge
+مەلیکیەت|ملکیەت,مەلکیەت|خاوەندارێتی|core|ar|knowledge
+تەلاق|طلاق|جیابوونەوە|core|ar|knowledge
+فەهرەس|فەهرست,فهرس|پێڕست|strict|ar|knowledge
+سەتر|سطر|ڕیز|strict|ar|knowledge
+مۆشر|موشر,مؤشر|نیشانەر|core|en|knowledge
+زر|زڕ|دوگمە|strict|ar|knowledge
+ئیستعادە|ئیستیعادە,استعادة|گەڕاندنەوە|core|ar|knowledge
+تەنەفس|تنەفس|هەناسەدان|core|ar|knowledge
+تەوفیر|توفیر|دابینکردن|core|ar|knowledge
+تەفاهوم|تفاهوم,تفاهم|تێگەیشتن|core|ar|knowledge
+دەوران|دوران|خوڕان|core|ar|knowledge
+ئینخیفاض|ئینخیفاز,انخفاض|نزمی|strict|ar|knowledge
+موناخ|مەناخ,مناخ|کەشوهەوا|core|ar|knowledge

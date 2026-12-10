@@ -1,0 +1,33 @@
+حەسوودی|حسودی|چاونەپیتی|core|ar|knowledge
+نەدامەت|ندامەت|پەشیمانی|core|ar|knowledge
+بوخل|بخل|چرووکی|strict|ar|knowledge
+غورور|غرور|لووتبەرزی|core|ar|knowledge
+دەهشەت|دهشة|تۆقین|strict|ar|knowledge
+بالتالی|بالتالي|بۆیە|strict|ar|knowledge
+بالفعل|بالفیعل|بەڕاستی|strict|ar|knowledge
+بالطبع||بێگومان|strict|ar|knowledge
+بالإضافة|بالاضافة|سەرباری|strict|ar|knowledge
+بالتحديد|بالتحدید|بەتایبەتی|strict|ar|knowledge
+بالضرورة|بالضروره|پێویستە|strict|ar|knowledge
+بالأساس|بالاساس|لە بنەڕەتدا|strict|ar|knowledge
+بالعکس|بالعكس|بەپێچەوانەوە|strict|ar|knowledge
+موستەقبەلەن|مستقبلا|لە داهاتوودا|strict|ar|knowledge
+نەزەریەن|نظريا|بە تیۆری|strict|ar|knowledge
+مەبدەئیەن|مبدئيا|بە بنەما|strict|ar|knowledge
+بالنەتیجە|بالنتيجة|لە ئەنجامدا|strict|ar|knowledge
+بالکامل|بالكامل|بە تەواوی|strict|ar|knowledge
+ئەیزەن|أيضا,ایضا|هەروەها|strict|ar|knowledge
+ئیجتیماعیەن|اجتماعيا|بە کۆمەلایەتی|strict|ar|knowledge
+ئیقتیسادیەن|اقتصاديا|بە ئابووری|strict|ar|knowledge
+سیاسیەن|سياسيا|بە ڕامیاری|strict|ar|knowledge
+تیبیەن|طبيا|بە پزیشکی|strict|ar|knowledge
+عیلمیەن|علميا|بە زانستی|strict|ar|knowledge
+تاریخیەن|تاريخيا|بە مێژوویی|strict|ar|knowledge
+فەنیەن|فنيا|بە تەکنیکی|strict|ar|knowledge
+نەفسیەن|نفسيا|بە دەروونی|strict|ar|knowledge
+فیکریەن|فكريا|بە بیری|strict|ar|knowledge
+لوغەویەن|لغويا|بە زمانەوانی|strict|ar|knowledge
+قانونیەن|قانونيا|بە یاسایی|strict|ar|knowledge
+واقیعیەن|واقعيا|لە ڕاستیدا|strict|ar|knowledge
+فیعلیەن|فعليا|بەڕاستی|strict|ar|knowledge
+ڕەسمیەن|رەسمیەن,رسميا|بە فەرمی|strict|ar|knowledge
