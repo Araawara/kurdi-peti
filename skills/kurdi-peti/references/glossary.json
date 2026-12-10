@@ -3250,6 +3250,18 @@
     {"loan": "قانونیەن", "variants": ["قانونيا"], "origin": "ar", "pure": ["بە یاسایی"], "level": "strict", "source": "knowledge", "review": true},
     {"loan": "واقیعیەن", "variants": ["واقعيا"], "origin": "ar", "pure": ["لە ڕاستیدا"], "level": "strict", "source": "knowledge", "review": true},
     {"loan": "فیعلیەن", "variants": ["فعليا"], "origin": "ar", "pure": ["بەڕاستی"], "level": "strict", "source": "knowledge", "review": true},
-    {"loan": "ڕەسمیەن", "variants": ["رەسمیەن", "رسميا"], "origin": "ar", "pure": ["بە فەرمی"], "level": "strict", "source": "knowledge", "review": true}
+    {"loan": "ڕەسمیەن", "variants": ["رەسمیەن", "رسميا"], "origin": "ar", "pure": ["بە فەرمی"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "موفەتیش", "variants": ["مفتش"], "origin": "ar", "pure": ["پشکنەر"], "level": "core", "source": "common", "review": true},
+    {"loan": "موکافاه", "variants": ["مکافأة", "موکافات"], "origin": "ar", "pure": ["خەڵات"], "level": "core", "source": "common", "review": true},
+    {"loan": "ڕاسب", "variants": ["راسب", "رسوب"], "origin": "ar", "pure": ["شکستهێنان"], "level": "core", "source": "common", "review": true},
+    {"loan": "ئیستیتلاع", "variants": ["استطلاع"], "origin": "ar", "pure": ["ڕاپرسی"], "level": "core", "source": "common", "review": true},
+    {"loan": "تەنەبو", "variants": ["تنبؤ"], "origin": "ar", "pure": ["پێشبینی"], "level": "core", "source": "literature", "review": true},
+    {"loan": "ئاساس", "variants": ["أساس", "اساس"], "origin": "ar", "pure": ["بنچینە"], "level": "core", "source": "common", "review": true},
+    {"loan": "خەریج", "variants": ["خریج"], "origin": "ar", "pure": ["دەرچوو"], "level": "core", "source": "common", "review": true},
+    {"loan": "زەمیل", "variants": ["زمیل"], "origin": "ar", "pure": ["هاوکار"], "level": "core", "source": "common", "review": true},
+    {"loan": "مودەریس", "variants": ["مدرس"], "origin": "ar", "pure": ["مامۆستا"], "level": "core", "source": "literature", "review": true, "exact": true},
+    {"loan": "مهەنی", "variants": ["مهني"], "origin": "ar", "pure": ["پیشەیی"], "level": "core", "source": "common", "review": true},
+    {"loan": "موجتەمیع", "variants": ["مجتمع"], "origin": "ar", "pure": ["کۆمەڵگا"], "level": "core", "source": "common", "review": true},
+    {"loan": "کیتابی", "variants": ["كتابي"], "origin": "ar", "pure": ["نووسراو"], "level": "core", "source": "common", "review": true}
   ]
 }

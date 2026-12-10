@@ -1,0 +1,12 @@
+موفەتیش|مفتش|پشکنەر|core|ar|common
+موکافاه|مکافأة,موکافات|خەڵات|core|ar|common
+ڕاسب|راسب,رسوب|شکستهێنان|core|ar|common
+ئیستیتلاع|استطلاع|ڕاپرسی|core|ar|common
+تەنەبو|تنبؤ|پێشبینی|core|ar|literature
+ئاساس|أساس,اساس|بنچینە|core|ar|common
+خەریج|خریج|دەرچوو|core|ar|common
+زەمیل|زمیل|هاوکار|core|ar|common
+مودەریس|مدرس|مامۆستا|core|ar|literature
+مهەنی|مهني|پیشەیی|core|ar|common
+موجتەمیع|مجتمع|کۆمەڵگا|core|ar|common
+کیتابی|كتابي|نووسراو|core|ar|common
