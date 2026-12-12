@@ -1,0 +1,4 @@
+ئیشتهار|اشتهار|ناوبانگ|core|ar|common
+تەداول|تداول|باوبوون|core|ar|common
+تەفوق|تفوق|زاڵبوون|core|ar|common
+بوروز|بروز|دیاربوون|core|ar|common
