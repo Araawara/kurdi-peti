@@ -1,0 +1,10 @@
+عەتامە|عتامه,عتامة|تۆخی|strict|ar|knowledge
+ئینبیعاس|ئینبیعاث,انبعاث|دەرچوون|core|ar|knowledge
+تەشەتوت|تشتت|پرشوبڵاوبوونەوە|strict|ar|knowledge
+تەسارع|تسارع|خێراکردن|core|ar|knowledge
+ئیغما|ئیغماء,اغماء|بێهۆشبوون|core|ar|knowledge
+ئینجراف|انجراف|خوردبوون|core|ar|knowledge
+تەضەخوم|تەزەخوم,تضخم|هەڵکشانی نرخ|strict|ar|knowledge
+لاحیم|لاحم|گۆشتخۆر|strict|ar|knowledge
+عاشیب|عاشب|گیاخۆر|strict|ar|knowledge
+ئینزیغاط|انضغاط,ئینضیغاط|پەستبوونەوە|strict|ar|knowledge

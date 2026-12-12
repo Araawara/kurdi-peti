@@ -1,0 +1,14 @@
+عادل|عادل|دادپەروەر|core|ar|literature
+ئینساف|ئینساف|دادپەروەری|core|ar|literature
+زالم|زالم,ظالم|ستەمکار|core|ar|literature
+زوڵم|زوڵم,ظولم|ستەم|core|ar|literature
+باتیل|باتیل|نادرست|core|ar|literature
+قازی|قازی,قاضی|دادوەر|core|ar|literature
+حوکم|حوکم|بڕیار|core|ar|literature
+مەعاش|مەعاش|مووچە|core|ar|literature
+ئەجر|ئەجر,اجر|کرێ|core|ar|literature
+موقابیل|موقابیل,مقابل|بەرامبەر|core|ar|literature
+ئیزن|ئیزن|ڕێگە|core|ar|literature
+تەئسیر|تەئسیر,تاثیر|کاریگەری|core|ar|literature
+نیەت|نیەت|مەبەست|core|ar|literature
+قەست|قەست|مەبەست|core|ar|literature
