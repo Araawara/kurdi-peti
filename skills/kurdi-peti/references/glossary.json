@@ -3547,6 +3547,25 @@
     {"loan": "فیلتەر", "variants": [], "origin": "en", "pure": ["پاڵاوتن"], "level": "core", "source": "common", "review": true},
     {"loan": "درافت", "variants": [], "origin": "en", "pure": ["ڕەشنووس"], "level": "core", "source": "common", "review": true},
     {"loan": "فۆروارد", "variants": [], "origin": "en", "pure": ["ڕەوانەکردن"], "level": "core", "source": "common", "review": true},
-    {"loan": "ڕیدایرێکت", "variants": [], "origin": "en", "pure": ["ئاراستەکردن"], "level": "strict", "source": "common", "review": true}
+    {"loan": "ڕیدایرێکت", "variants": [], "origin": "en", "pure": ["ئاراستەکردن"], "level": "strict", "source": "common", "review": true},
+    {"loan": "ئیختیسار", "variants": ["ئیختیزال"], "origin": "ar", "pure": ["کورتکردنەوە"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "مەسنا", "variants": [], "origin": "ar", "pure": ["دووانە"], "level": "strict", "source": "knowledge", "review": true},
+    {"loan": "مجس", "variants": ["مەجەس"], "origin": "ar", "pure": ["هەستکەر"], "level": "core", "source": "knowledge", "review": true},
+    {"loan": "تەرادوف", "variants": ["ترادف"], "origin": "ar", "pure": ["هاوواتایی"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "تەخەثور", "variants": ["تخثر", "تەخەسور"], "origin": "ar", "pure": ["لەختەبوونی خوێن"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "ئوفوق", "variants": ["أفق", "افق"], "origin": "ar", "pure": ["ئاسۆ"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "مەنزوور", "variants": ["منظور", "مەنزور"], "origin": "ar", "pure": ["ڕوانگە"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "تەفاضول", "variants": ["تفاضل", "تەفاضل"], "origin": "ar", "pure": ["جیاکردن"], "level": "strict", "source": "wiki", "review": true},
+    {"loan": "تەمریر", "variants": ["تمریر"], "origin": "ar", "pure": ["تێپەڕاندن"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "تەجریم", "variants": ["تجریم"], "origin": "ar", "pure": ["تاوانیکردن"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "عوزلە", "variants": ["عزلة", "عزله"], "origin": "ar", "pure": ["تەنیایی"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "نیسیان", "variants": ["نسیان"], "origin": "ar", "pure": ["لەبیرچوون"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "تەزەکور", "variants": ["تذکر", "تەزەکر"], "origin": "ar", "pure": ["بیرهاتنەوە"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "تەموح", "variants": ["طموح"], "origin": "ar", "pure": ["ئاواتەخوازی"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "ئینتیما", "variants": ["انتماء", "إنتماء"], "origin": "ar", "pure": ["پابەندی"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "زەواحیف", "variants": ["زواحف"], "origin": "ar", "pure": ["خشۆکەکان"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "بوزور", "variants": ["بذور", "بزور"], "origin": "ar", "pure": ["تۆوەکان"], "level": "core", "source": "wiki", "review": true},
+    {"loan": "ڕەواسیب", "variants": ["رواسب"], "origin": "ar", "pure": ["لیخاو"], "level": "strict", "source": "wiki", "review": true},
+    {"loan": "ئەسرا", "variants": ["أسرى", "اسرى"], "origin": "ar", "pure": ["دیلەکان"], "level": "core", "source": "wiki", "review": true}
   ]
 }

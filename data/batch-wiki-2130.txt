@@ -1,0 +1,3 @@
+ئیختیسار|ئیختیزال|کورتکردنەوە|core|ar|knowledge
+مەسنا||دووانە|strict|ar|knowledge
+مجس|مەجەس|هەستکەر|core|ar|knowledge
