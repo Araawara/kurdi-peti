@@ -1,0 +1,23 @@
+فیشار|فشار|گوشار|core|fa|common
+قیح|قيح|چرک|core|ar|common
+کەفیف|كفيف|نابینا|core|ar|common
+ئەسەم|اصم,أصم|کەڕ|core|ar|common
+ئەبکەم|ابکم,أبکم|لاڵ|core|ar|common
+عەقلی|عقلي,عقلی|بیری|core|ar|common
+ئیعاقە|اعاقة,إعاقة|کەمتوانی|core|ar|common
+تەجمیل|تجمیل|جوانکاری|core|ar|common
+وەراسە|وراثة,وراثه|کەلەپوورگری|core|ar|common
+خومول|خمول|کەسالی|core|ar|common
+شەهیە|شهية,شهیه|ئارەزووی خۆراک|strict|ar|common
+تەسەووس|تسوس|کرمی ددان|strict|ar|common
+ڕەداعە|رضاعة,رضاعه|شیردان|core|ar|common
+موسەکین|مسکن,مسكن|ئارامبەخش|core|ar|common
+سەمەم|صمم|کەڕی|strict|ar|common
+بەکەم|بكم|لاڵی|strict|ar|common
+ڕەهاب|رهاب|ترس|strict|ar|common
+قوفازات|قفازات|دەستکێش|core|ar|common
+زوکام|زکام|سەرماگرتن|core|ar|common
+موساب|مصاب|تووشبوو|strict|ar|literature
+حاڵەت|حالت,حالة|بارودۆخ|core|fa|common
+عاهە|عاهة,عاهه|کەمتوانی|strict|ar|common
+ڕەشح|رشح|سەرماگرتن|core|ar|common

@@ -1,0 +1,14 @@
+هادئ|هادئ|هێمن|core|ar|knowledge
+عەنیف|عنیف|توند|core|ar|knowledge
+ئیستینائی|اصطناعی,ئیستیناعی|دەستکرد|strict|ar|knowledge
+وەهمی|وهمی|خەیاڵی|core|ar|knowledge
+جاف|جاف|وشک|core|ar|knowledge
+فارغ|فارغ|بەتاڵ|core|ar|knowledge
+عەمیق|عمیق|قووڵ|core|ar|knowledge
+شامیل|شامل|گشتگیر|core|ar|knowledge
+کوللی|کلی|گشتی|core|ar|knowledge
+موتەماسیل|متماثل|هاوشێوە|strict|ar|knowledge
+جوزئی|جزئی|بەشی|strict|ar|knowledge
+موتەعەددید|متعدد|فرە|core|ar|knowledge
+موشتەرەک|مشترک|هاوبەش|core|ar|knowledge
+موتەواسیل|متواصل|بەردەوام|core|ar|knowledge
