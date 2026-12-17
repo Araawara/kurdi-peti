@@ -1,0 +1,8 @@
+زەمانەت|ضمان,زمانة|دڵنیایی|core|ar|knowledge
+جودە|جودة|چۆنیەتی|core|ar|knowledge
+کەفائە|كفاءة|کارامەیی|core|ar|knowledge
+فەعالیە|فعالية|کاریگەری|core|ar|knowledge
+شەفافیە|شفافية|ڕوونی|core|ar|knowledge
+نەزاهە|نزاهة|دەستپاکی|core|ar|knowledge
+شومولیە|شمولية|گشتگیری|core|ar|knowledge
+ڕیادە|ریادة|پێشەنگی|core|ar|knowledge

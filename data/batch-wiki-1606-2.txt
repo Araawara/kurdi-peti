@@ -1,0 +1,13 @@
+بورکان|بركان,بوڕکان|گڕکێو|core|ar|knowledge
+موستەوتەنە|مستوطنة,موستەوتەنه|دانیشتگا|core|ar|knowledge
+موستەعمەرە|مستعمرة,موستەعمەره|داگیراو|core|ar|knowledge
+تەرحیل|ترحيل|دوورخستنەوە|core|ar|knowledge
+ئیخلا|اخلاء,إخلاء|بەتاڵکردنەوە|core|ar|knowledge
+ماهیه|ماهية,ماهیة|بنچینە|strict|ar|knowledge
+غایه|غاية,غایە|مەبەست|core|ar|knowledge
+تەباعە|طباعة,طباعه|چاپکردن|core|ar|knowledge
+موقیع|موقع,مۆقع|ماڵپەڕ|core|ar|knowledge
+تەنسیب|تنصيب,تەنسیب|دامەزراندن|core|ar|knowledge
+موتەسەفح|متصفح,موتەسەفح|وێبگەڕ|core|ar|knowledge
+تەحەقوق|تحقق,تەحەقق|دڵنیابوون|core|ar|knowledge
+تەرخیس|ترخيص,تەرخیس|مۆڵەتنامە|core|ar|knowledge

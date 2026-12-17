@@ -1,0 +1,8 @@
+تەخەضوم|تضخم,ته‌خه‌ضوم|گرانبوون|core|ar|knowledge
+فائیده|فائدة,فایده|سوو|core|ar|knowledge
+سادیرات|صادرات,سادیراتی|هەناردن|core|ar|knowledge
+عومله|عملة,عومله‌|دراو|core|ar|knowledge
+تامین|تأمین,تامین|بیمە|core|ar|knowledge
+ڕاسمالیه|رأسمالية,راسمالیه|سەرمایەداری|core|ar|knowledge
+تەکلیفە|تكلفة,تەکلیفه|تێچوو|core|ar|knowledge
+ئیدیخار|ادخار,ئیدیخاری|پاشکەوت|strict|ar|knowledge

@@ -1,0 +1,6 @@
+موعەددەل|معدل|تێکڕا|core|ar|knowledge
+فەلەک|فلك|ئەستێرەناسی|core|ar|knowledge
+تەشریح|تشريح|لەشناسی|core|ar|knowledge
+هەندەسە|هندسة|ئەندازیاری|core|ar|knowledge
+عیمارە|عمارة|تەلارسازی|core|ar|knowledge
+زیراعەت|زراعة|کشتوکاڵ|core|ar|knowledge

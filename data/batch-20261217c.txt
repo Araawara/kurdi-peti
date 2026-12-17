@@ -1,0 +1,17 @@
+واجیب|واجب|ئەرک|core|ar|knowledge
+ڕوسوب|رسوب|شکستخواردن|core|ar|knowledge
+نەجاح|نجاح|سەرکەوتن|core|ar|knowledge
+تەسجیل|تسجيل|تۆمارکردن|core|ar|knowledge
+ئیجازە|إجازة,ئیجازه|پشوو|core|ar|knowledge
+عوتلە|عطلة|پشوو|core|ar|knowledge
+تەبرید|تبريد|ساردکردنەوە|core|ar|knowledge
+تەسخین|تسخين|گەرمکردنەوە|core|ar|knowledge
+تەمەددود|تمدد|فراوانبوون|core|ar|knowledge
+عەزل|عزل|دابڕین|core|ar|knowledge
+بورهان|برهان|بەڵگە|core|ar|knowledge
+فیقرە|فقرة|بەند|core|ar|knowledge
+عەلامە|علامة|خاڵ|core|ar|knowledge
+موراقەبە|مراقبة|چاودێری|core|ar|knowledge
+غەش|غش|فێڵ|core|ar|knowledge
+ئینزیباط|انضباط|ڕێکوپێکی|core|ar|knowledge
+موکافەئە|مكافأة|خەڵات|core|ar|knowledge

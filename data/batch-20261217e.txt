@@ -1,0 +1,7 @@
+بایۆلۆژیا|بیولوجیا|زیندەزانی|core|en|knowledge
+ئەنسرۆپۆلۆژیا|انثروبولوجیا|مرۆڤناسی|core|en|knowledge
+ئارکیۆلۆژیا|اركیولوجیا|شوێنەوارناسی|core|en|knowledge
+ئیکۆلۆژیا|ایکولوجیا|ژینگەناسی|core|en|knowledge
+زوئۆلۆژیا|زولوجیا|ئاژەڵناسی|core|en|knowledge
+بۆتانی|بوتانی|ڕوەکناسی|core|en|knowledge
+ئەنەتۆمی|اناتومی|لەشناسی|core|en|knowledge
