@@ -6,6 +6,8 @@ on:
     paths:
       - "skills/kurdi-peti/**"
       - "build.py"
+      - "chatgpt/instructions.md"
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -25,3 +27,22 @@ jobs:
           git add skills/kurdi-peti/references/glossary.md mcp/api/kp_check.py mcp/api/kp_data.py
           git diff --cached --quiet || git commit -m "نوێکردنەوەی پەڕگە دروستکراوەکان"
           git push
+      # پاکێجەکان بۆ داگرتن: هەر کەسێک بێ Python دەتوانێت دایانبگرێت
+      # https://github.com/<owner>/<repo>/releases/latest/download/kurdi-peti-skill.zip
+      - name: بڵاوکردنەوەی پاکێجەکان بۆ داگرتن
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git tag -f latest
+          git push -f origin latest
+          n=$(python -c "import json;print(len(json.load(open('skills/kurdi-peti/references/glossary.json',encoding='utf-8'))['entries']))")
+          notes="دوایین وەشانی «کوردیی پەتی» · ${n} وشە · $(date -u +%Y-%m-%d)
+
+          - kurdi-peti-skill.zip: بۆ Claude.ai (Settings ← Capabilities ← Skills ← Upload skill)
+          - kurdi-peti-chatgpt.zip: بۆ Custom GPT لە ChatGPT (Instructions و Knowledge)"
+          if gh release view latest >/dev/null 2>&1; then
+            gh release edit latest --title "کوردیی پەتی (دوایین وەشان)" --notes "$notes" --latest
+          else
+            gh release create latest --title "کوردیی پەتی (دوایین وەشان)" --notes "$notes" --latest
+          fi
+          gh release upload latest dist/kurdi-peti-skill.zip dist/kurdi-peti-chatgpt.zip --clobber

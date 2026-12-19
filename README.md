@@ -15,44 +15,61 @@
 
 ## دامەزراندن
 
-سەرەتا پاکێجەکان دروست بکە:
+هیچ بەرنامەسازییەک پێویست نییە. یەکێک لەم ڕێگایانە هەڵبژێرە:
+
+| بەرنامە | ئاسانترین ڕێگا | کات |
+|---|---|---|
+| Claude.ai (وێب، دێسکتۆپ، مۆبایل) | connector یان skill | ١ خولەک |
+| ChatGPT | connector یان Custom GPT | ٢ تا ٥ خولەک |
+| Claude Code | پلگین | ١ خولەک |
+
+### ١. Connector: بێ داگرتن (Claude.ai و ChatGPT)
+
+تەنها ئەم بەستەرە دابنێ، و فەرهەنگەکە هەمیشە نوێ دەبێت:
 
 ```
-python build.py
+https://kurdi-peti.vercel.app/mcp
 ```
 
-### Claude.ai (وێب، دێسکتۆپ، مۆبایل)
+**Claude.ai:**
+1. بڕۆ بۆ **Settings ← Connectors**.
+2. **Add custom connector** هەڵبژێرە.
+3. ناو: `کوردیی پەتی`، بەستەر: سەرەوە. هیچ وشەی نهێنییەک پێویست نییە.
+4. لە وێبدا زیادی بکە؛ دواتر لە بەرنامەی مۆبایل و دێسکتۆپیشدا کار دەکات.
 
-1. `dist/kurdi-peti-skill.zip` دابگرە.
-2. لە Claude.ai بڕۆ بۆ **Settings ← Capabilities ← Skills**.
-3. **Upload skill** هەڵبژێرە و پەڕگەکە باربکە.
-4. ئەگەر code execution چالاک بێت، Claude دەتوانێت پشکەرەکەش بەکاربهێنێت.
+**ChatGPT:**
+1. بڕۆ بۆ **Settings ← Apps & Connectors ← Advanced** و **Developer mode** چالاک بکە.
+2. **Create** هەڵبژێرە، بەستەرەکە دابنێ، و **Authentication: No authentication** هەڵبژێرە.
+3. لە گفتوگۆدا، بە دوگمەی **+** «کوردیی پەتی» چالاک بکە.
 
-### Claude Code
+دوای ئەوە بنووسە: «ئەم دەقە بپشکنە: …» یان «وشەی … بە کوردیی پەتی چییە؟».
+
+### ٢. Skill بۆ Claude.ai
+
+Skill وا دەکات Claude هەمیشە، بێ ئەوەی داوای بکەیت، بە کوردیی پەتی بنووسێت.
+
+1. **[kurdi-peti-skill.zip دابگرە](https://github.com/Araawara/kurdi-peti/releases/latest/download/kurdi-peti-skill.zip)** (مەیکەرەوە).
+2. لە Claude.ai بڕۆ بۆ **Settings ← Capabilities** و **Code execution** چالاک بکە.
+3. لە هەمان پەڕەدا، لە بەشی **Skills**، **Upload skill** هەڵبژێرە و پەڕگەکە باربکە.
+
+باشترین ئەنجام: skill و connector پێکەوە.
+
+### ٣. Custom GPT بۆ ChatGPT
+
+1. **[kurdi-peti-chatgpt.zip دابگرە](https://github.com/Araawara/kurdi-peti/releases/latest/download/kurdi-peti-chatgpt.zip)** و بیکەرەوە.
+2. لە ChatGPT بڕۆ بۆ **GPTs ← Create ← Configure**.
+3. ناوەڕۆکی `instructions.md` لەبەر بگرەوە و بیخەرە ناو **Instructions**.
+4. لە **Knowledge**دا ئەم چوار پەڕگەیە باربکە: `glossary.json`، `rules.md`، `software.md`، `check.py`.
+5. **Code Interpreter & Data Analysis** چالاک بکە و **Create** هەڵبژێرە.
+
+### ٤. Claude Code
 
 ```
 /plugin marketplace add Araawara/kurdi-peti
 /plugin install kurdi-peti@kurdi-peti
 ```
 
-### ChatGPT (Custom GPT)
-
-1. **Explore GPTs ← Create ← Configure**.
-2. ناوەڕۆکی `dist/chatgpt/instructions.md` بخەرە ناو **Instructions**.
-3. لە **Knowledge**دا ئەم چوار پەڕگەیە باربکە: `glossary.json`، `rules.md`، `software.md`، `check.py`.
-4. **Code Interpreter & Data Analysis** چالاک بکە.
-5. بە **Anyone with the link** یان **GPT Store** بڵاوی بکەرەوە، بۆ ئەوەی هەموو کەس بەکاری بهێنێت.
-
-### Connector (Claude.ai و ChatGPT)
-
-بەستەری ڕاژەکار: **https://kurdi-peti.vercel.app/mcp**
-
-- **Claude.ai:** Settings ← Connectors ← Add custom connector ← بەستەرەکە دابنێ.
-- **ChatGPT:** Settings ← Apps & Connectors ← Advanced ← Developer mode چالاک بکە ← Create ← بەستەرەکە دابنێ، Authentication: No authentication.
-
-ئامرازەکان: `search_word` (گەڕان لە فەرهەنگ)، `ui_term` (زاراوەی ڕووکار، ئینگلیزی ← کوردی)، `check_text` (پشکنینی دەق)، `suggest_word` (پێشنیارکردنی وشە)، `get_guide` (ڕێنمایی)، `search` و `fetch`.
-
-بڵاوکردنەوەی وەشانی نوێ: هەر گۆڕانکارییەک لە لقی `main`ی GitHub، Vercel خۆکارانە بڵاوی دەکاتەوە (Root Directory: `mcp`). وشەیەک کە لە Issuesدا پەسەند دەکرێت، دوای چەند خولەکێک لە connectorەکەدا بەردەست دەبێت.
+پلگینەکە skill و connectorەکە پێکەوە دادەمەزرێنێت.
 
 ڕێنماییی تەواو: https://kurdi-peti.vercel.app/docs.html
 

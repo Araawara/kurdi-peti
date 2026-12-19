@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kurdi-peti": {
+      "type": "http",
+      "url": "https://kurdi-peti.vercel.app/mcp"
+    }
+  }
+}

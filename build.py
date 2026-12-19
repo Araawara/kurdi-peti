@@ -7,6 +7,7 @@ Outputs:
   skills/kurdi-peti/references/glossary.md   خشتەی فەرهەنگ بۆ خوێندنەوەی مۆدێل
   dist/kurdi-peti-skill.zip                  بۆ بارکردن لە Claude.ai
   dist/chatgpt/                              پەڕگەکانی Custom GPT
+  dist/kurdi-peti-chatgpt.zip                هەمان پەڕگەکان لە یەک پاکێجدا، بۆ داگرتن
 """
 import base64
 import gzip
@@ -58,6 +59,9 @@ def build_chatgpt():
     shutil.copy(ROOT / "chatgpt" / "instructions.md", out)
     for f in [REFS / "glossary.json", REFS / "rules.md", REFS / "software.md", SKILL / "scripts" / "check.py"]:
         shutil.copy(f, out)
+    with zipfile.ZipFile(DIST / "kurdi-peti-chatgpt.zip", "w", zipfile.ZIP_DEFLATED) as z:
+        for f in sorted(out.iterdir()):
+            z.write(f, Path("kurdi-peti-chatgpt") / f.name)
     return out
 
 
