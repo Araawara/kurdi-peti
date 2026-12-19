@@ -53,7 +53,6 @@ CHAR_RULES = [
 ]
 STYLE_RULES = [
     (re.compile(f"{NOT_LETTER_BEFORE}ر"), "وشە بە «ر» دەست پێناکات ← «ڕ»"),
-    (re.compile(f"ه{NOT_LETTER_AFTER}"), "کۆتایی وشە بە «ه»: ئەگەر دەنگی «ە»یە، «ە» بنووسە"),
     (re.compile("ھ"), "«ھ» ← «ه»"),
     (re.compile(f"(?<=[{LETTERS}])\\s?\\?"), "«?» ← «؟»"),
     (re.compile(f"(?<=[{LETTERS}]),"), "«,» ← «،»"),
