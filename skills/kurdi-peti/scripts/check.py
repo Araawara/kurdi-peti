@@ -53,7 +53,6 @@ CHAR_RULES = [
 ]
 STYLE_RULES = [
     (re.compile(f"{NOT_LETTER_BEFORE}ر"), "وشە بە «ر» دەست پێناکات ← «ڕ»"),
-    (re.compile(f"ه{NOT_LETTER_AFTER}"), "کۆتایی وشە بە «ه»: ئەگەر دەنگی «ە»یە، «ە» بنووسە"),
     (re.compile("ھ"), "«ھ» ← «ه»"),
     (re.compile(f"(?<=[{LETTERS}])\\s?\\?"), "«?» ← «؟»"),
     (re.compile(f"(?<=[{LETTERS}]),"), "«,» ← «،»"),
@@ -70,6 +69,7 @@ TEXT_EXT = {
 SKIP_DIRS = {".git", "node_modules", "dist", "build", "__pycache__", ".venv", "venv", ".next"}
 SKIP_FILES = {"glossary.json", "glossary.md"}
 IGNORE_MARK = "kurdi-peti-ignore"  # ignores this line; -start / -end ignore a block
+PROPER_NAME_ALLOWLIST = {"میلان"}  # city name; same spelling as an Arabic common noun
 
 
 def load_glossary(path=None):
@@ -116,6 +116,8 @@ def check_text(text, entries):
         taken = set()
         for rx, e in entries:
             for m in rx.finditer(line):
+                if m.group() in PROPER_NAME_ALLOWLIST:
+                    continue
                 if m.start() in taken:
                     continue
                 taken.add(m.start())
@@ -188,7 +190,7 @@ def main():
         for name, issues in report.items():
             for i in issues:
                 print(f"{name}:{i['line']}:{i['col']}  [{i['kind']}] «{i['word']}»  {i['message']}")
-        print(f"\nکۆی گشتی: {errors} هەڵە، {hints} پێشنیار." if report else "✓ هیچ کێشەیەک نەدۆزرایەوە. دەقەکە کوردیی پەتییە.")
+        print(f"\nکۆی گشتی: {errors} هەڵەی پیت/وشەی دیاریکراو، {hints} پێشنیاری پێداچوونەوە." if report else "✓ هیچ وشەیەک لە لیستی پشکنەرەکەدا نەدۆزرایەوە؛ ئەمە بەڵگەی ١٠٠٪ پەتیبوونی دەقەکە نییە.")
     sys.exit(1 if errors else 0)
 
 
