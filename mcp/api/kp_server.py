@@ -5,6 +5,7 @@ Vercel runs the `handler` class; locally: python api/index.py 8000
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -310,10 +311,95 @@ code{{background:#f1f5f9;padding:4px 8px;border-radius:6px;direction:ltr;display
 <img src="/icon.png" alt="ئاڵای کوردستان">
 <h1>کوردیی پەتی</h1>
 <p>ئامرازێک بۆ Claude و ChatGPT کە وا لە ژیریی دەستکرد دەکات بە کوردیی سۆرانیی سەد لە سەد پەتی بنووسێت.</p>
+<p><b>پشکنەری دەق، بێ هەژمار:</b> <a href="/check">{base}/check</a></p>
 <p><b>بەستەری connector:</b><br><code>{base}/mcp</code></p>
 <p><b>فەرهەنگ:</b> {count} وشە</p>
 <p><b>دروستکەر:</b> ئاوارە ق. محەمەد (Awara Q. Muhammad)</p>
 </body></html>"""
+
+
+# ---- web checker: /check.html sends the text and gets every issue with its position and fixes ----
+WEB_MAX_CHARS = 20000
+WEB_MAX_ISSUES = 300
+VOWEL_END = "اەۆێیو"
+STYLE_FIX = {"ر": "ڕ", "ه": "ە", "ھ": "ه", "?": "؟", ",": "،", ";": "؛"}
+LIGHT_VERB = re.compile(r"\s+(?:ب|دە|نا|نە|مە|ئە)?(?:کە|کرد|کر|کەم|کەین)")
+CHAR_FIX = {rx.pattern: repl for rx, repl, _ in check.CHAR_RULES}
+
+
+def join_suffix(pure, suffix):
+    """Put the Sorani suffix of the loanword back on its replacement: فایلەکە ← پەڕگەکە، مەسەلەکە ← پرسەکە."""
+    if not suffix:
+        return pure
+    if pure.endswith("کردن") and suffix.startswith("کرد"):
+        pure = pure[:-4]
+    if pure[-1] in VOWEL_END:
+        if suffix.startswith("ەک"):
+            suffix = suffix[1:]
+        elif suffix.startswith("ێک"):
+            suffix = "یەک" + suffix[2:]
+        elif suffix.startswith("ە"):
+            suffix = "ی" + suffix
+    else:
+        if suffix.startswith("یەک"):
+            suffix = "ێک" + suffix[3:]
+        elif suffix.startswith("ک"):
+            suffix = "ە" + suffix
+    return pure + suffix
+
+
+def char_fix(word):
+    for pattern, repl in CHAR_FIX.items():
+        if re.fullmatch(pattern, word):
+            return repl
+    return None
+
+
+def entry_at(line, col, word):
+    for rx, e in COMPILED:
+        m = rx.match(line, col - 1)
+        if m and m.group() == word:
+            return e
+    return None
+
+
+def web_check(text):
+    text = text[:WEB_MAX_CHARS]
+    issues = check.check_text(text, COMPILED)
+    raw_lines = text.splitlines(keepends=True)
+    starts, pos = [], 0
+    for raw in raw_lines:
+        starts.append(pos)
+        pos += len(raw)
+    out = []
+    for i in issues[:WEB_MAX_ISSUES]:
+        raw = raw_lines[i["line"] - 1]
+        start = starts[i["line"] - 1] + i["col"] - 1
+        word = i["word"]
+        while start < len(text) - 1 and text[start] != word[:1] and text[start].isspace():
+            start += 1  # «؟» rule matches the space before «?»
+        options = []
+        if word in STYLE_FIX:
+            options = [STYLE_FIX[word]]
+        elif char_fix(word) is not None:
+            options = [char_fix(word)]
+        else:
+            e = entry_at(raw.translate(check.CHAR_MAP), i["col"], word)
+            if e:
+                forms = sorted({f.translate(check.CHAR_MAP) for f in [e["loan"], *e.get("variants", [])]}, key=len, reverse=True)
+                stem = next((f for f in forms if word.startswith(f)), word)
+                suffix = word[len(stem):]
+                options = []
+                for pure in e["pure"]:
+                    # «سەیڤ بکە» ← «پاشەکەوت بکە»، نەک «پاشەکەوتکردن بکە»
+                    if not suffix and pure.endswith("کردن") and LIGHT_VERB.match(text, start + len(word)):
+                        options.append(pure[:-4])
+                    options.append(join_suffix(pure, suffix))
+        out.append({"start": start, "end": start + len(word), "word": word, "kind": i["kind"],
+                    "message": i["message"], "options": options})
+    errors = sum(i["kind"] == "هەڵە" for i in issues)
+    return {"errors": errors, "suggestions": len(issues) - errors, "issues": out,
+            "truncated": len(text) >= WEB_MAX_CHARS or len(issues) > WEB_MAX_ISSUES}
 
 
 # ---- review page API: /review.html asks for unreviewed words and sends one verdict per word ----
@@ -374,6 +460,12 @@ class handler(BaseHTTPRequestHandler):
             self.send_header("Content-Length", "0")
             self.end_headers()
             return None
+        if path.rstrip("/") == "/check":
+            self.send_response(308)
+            self.send_header("Location", "/check.html")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return None
         if path == "/review/words":
             return self._send(200, json.dumps(review_words(), ensure_ascii=False).encode())
         if path.rstrip("/") == "/mcp":
@@ -385,6 +477,16 @@ class handler(BaseHTTPRequestHandler):
         self._send(200, HOME.format(base=self._base(), count=len(ENTRIES)).encode(), "text/html")
 
     def do_POST(self):
+        if self.path.split("?")[0] == "/check/text":
+            try:
+                length = min(int(self.headers.get("Content-Length") or 0), WEB_MAX_CHARS * 4 + 1024)
+                data = json.loads(self.rfile.read(length) or b"null")
+                text = data["text"] if isinstance(data, dict) and isinstance(data.get("text"), str) else None
+            except (ValueError, json.JSONDecodeError):
+                text = None
+            if text is None:
+                return self._send(400, json.dumps({"error": "دەق نەنێردراوە"}, ensure_ascii=False).encode())
+            return self._send(200, json.dumps(web_check(text), ensure_ascii=False).encode())
         if self.path.split("?")[0] == "/review/vote":
             try:
                 length = min(int(self.headers.get("Content-Length") or 0), 4096)
