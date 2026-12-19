@@ -301,21 +301,76 @@ HOME = """<!doctype html>
 <html lang="ckb" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>کوردیی پەتی</title>
-<meta name="description" content="ئامرازی نووسینی کوردیی سۆرانیی پەتی بۆ Claude و ChatGPT">
+<meta name="description" content="نووسینی کوردیی سۆرانیی پەتی: پشکنەری دەق، و connector و skill بۆ Claude و ChatGPT.">
+<meta property="og:title" content="کوردیی پەتی">
+<meta property="og:description" content="پشکنەری دەق، و ئامراز بۆ Claude و ChatGPT بۆ نووسینی کوردیی سۆرانیی پەتی.">
+<meta property="og:image" content="{base}/icon.png">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/icon.png">
-<style>body{{font-family:"Vazirmatn","Noto Naskh Arabic",Tahoma,sans-serif;max-width:640px;margin:48px auto;
-padding:0 16px;line-height:1.8;background:#fff;color:#1e293b}}img{{width:96px;border-radius:20px}}
-code{{background:#f1f5f9;padding:4px 8px;border-radius:6px;direction:ltr;display:inline-block}}</style>
-</head><body>
-<img src="/icon.png" alt="ئاڵای کوردستان">
-<h1>کوردیی پەتی</h1>
-<p>ئامرازێک بۆ Claude و ChatGPT کە وا لە ژیریی دەستکرد دەکات بە کوردیی سۆرانیی سەد لە سەد پەتی بنووسێت.</p>
-<p><b>پشکنەری دەق، بێ هەژمار:</b> <a href="/check">{base}/check</a></p>
-<p><b>بەستەری connector:</b><br><code>{base}/mcp</code></p>
-<p><b>فەرهەنگ:</b> {count} وشە</p>
-<p><b>دروستکەر:</b> ئاوارە ق. محەمەد (Awara Q. Muhammad)</p>
-</body></html>"""
+<style>
+:root{{--bg:#fbfaf7;--fg:#1d1b18;--mut:#5f5a52;--card:#fff;--line:#e6e1d8;--acc:#1f7a3a;--red:#c8102e;--ink:#fff}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#141311;--fg:#ece8e1;--mut:#a59f95;--card:#1d1c19;--line:#2e2c28;--acc:#4cc06e;--red:#ef5a6f;--ink:#0d1a10}}}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 "Vazirmatn","Noto Naskh Arabic",system-ui,sans-serif}}
+.flag{{height:6px;background:linear-gradient(var(--red) 0 33%,#fff 33% 66%,var(--acc) 66%)}}
+main{{max-width:640px;margin:0 auto;padding:24px 16px 40px}}
+header{{display:flex;align-items:center;gap:14px;margin-bottom:8px}}
+header img{{width:56px;height:56px;border-radius:14px;border:1px solid var(--line)}}
+h1{{font-size:24px;margin:0;line-height:1.3}}
+h2{{font-size:18px;margin:0 0 4px}}
+.mut{{color:var(--mut);font-size:15px}}
+.card{{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}}
+.btn{{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 16px;margin-top:8px;border-radius:12px;background:var(--acc);color:var(--ink);font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}}
+.url{{display:flex;gap:8px;margin-top:8px}}
+code{{flex:1;min-width:0;overflow-wrap:anywhere;direction:ltr;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}}
+.url .btn{{margin:0}}
+ol{{margin:8px 0 0;padding-inline-start:22px;font-size:15px}}
+a{{color:var(--acc)}}
+footer{{margin-top:24px;text-align:center;font-size:14px;color:var(--mut)}}
+</style>
+</head><body><div class="flag"></div><main>
+<header><img src="/icon.png" alt="ئاڵای کوردستان"><div><h1>کوردیی پەتی</h1>
+<div class="mut">نووسینی کوردیی سۆرانیی سەد لە سەد پەتی · {count} وشە</div></div></header>
+
+<section class="card">
+<h2>١. پشکنەری دەق</h2>
+<div class="mut">دەقەکەت دابنێ؛ وشە بیانییەکان و هەڵەی ڕێنووس ڕاست دەکاتەوە. هەژمار پێویست نییە.</div>
+<a class="btn" href="/check">پشکنەرەکە بکەرەوە</a>
+</section>
+
+<section class="card">
+<h2>٢. بۆ Claude</h2>
+<div class="mut">ئەم بەستەرە وەک connector زیاد بکە، ئیتر Claude بە کوردیی پەتی دەنووسێت و دەقەکانی دەپشکنێت.</div>
+<div class="url"><code id="u">{base}/mcp</code><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('u').textContent).then(()=>this.textContent='✓')">لەبەرگرتنەوە</button></div>
+<ol>
+<li>claude.ai ← <b>Settings ← Connectors</b>.</li>
+<li><b>Add custom connector</b>. ناو: <b>کوردیی پەتی</b>، بەستەر: ئەوەی سەرەوە.</li>
+<li><b>Add</b>. دوای ئەوە بە Claude بڵێ: «بە کوردیی پەتی بنووسە».</li>
+</ol>
+<div class="mut" style="margin-top:8px">باشتر: skillـەکەش زیاد بکە، بۆ ئەوەی Claude هەمیشە بە کوردیی پەتی بنووسێت.</div>
+<a class="btn" href="https://github.com/Araawara/kurdi-peti/releases/latest/download/kurdi-peti-skill.zip">داگرتنی skill</a>
+<ol><li>claude.ai ← <b>Settings ← Capabilities</b> ← <b>Skills</b> ← <b>Upload skill</b>، و پەڕگەکە باربکە.</li></ol>
+</section>
+
+<section class="card">
+<h2>٣. بۆ ChatGPT</h2>
+<div class="mut">هەمان بەستەری سەرەوە:</div>
+<ol>
+<li><b>Settings ← Apps &amp; Connectors ← Advanced</b> ← <b>Developer mode</b> چالاک بکە.</li>
+<li><b>Create</b>، بەستەرەکە دابنێ، <b>Authentication: No authentication</b>.</li>
+</ol>
+<a class="btn" href="https://github.com/Araawara/kurdi-peti/releases/latest/download/kurdi-peti-chatgpt.zip">پەڕگەکانی Custom GPT</a>
+</section>
+
+<section class="card">
+<h2>٤. یارمەتیمان بدە</h2>
+<div class="mut">بڵێ ئایا جێگرەوە کوردییەکان ڕاستن. بێ هەژمار.</div>
+<a class="btn" href="/review">پێداچوونەوەی وشەکان</a>
+</section>
+
+<footer><a href="/docs.html">ڕێنماییی تەواو</a> · <a href="https://github.com/Araawara/kurdi-peti">GitHub</a><br>
+دروستکەر: ئاوارە ق. محەمەد (Awara Q. Muhammad)</footer>
+</main></body></html>"""
 
 
 MCP_PAGE = """<!doctype html>
