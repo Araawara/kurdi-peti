@@ -318,6 +318,38 @@ code{{background:#f1f5f9;padding:4px 8px;border-radius:6px;direction:ltr;display
 </body></html>"""
 
 
+MCP_PAGE = """<!doctype html>
+<html lang="ckb" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کوردیی پەتی – بەستەری connector</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<style>
+:root{{--bg:#fbfaf7;--fg:#1d1b18;--mut:#5f5a52;--card:#fff;--line:#e6e1d8;--acc:#1f7a3a}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#141311;--fg:#ece8e1;--mut:#a59f95;--card:#1d1c19;--line:#2e2c28;--acc:#4cc06e}}}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:17px/1.8 "Vazirmatn","Noto Naskh Arabic",system-ui,sans-serif}}
+main{{max-width:560px;margin:0 auto;padding:24px 16px 40px}}
+h1{{font-size:22px;margin:0 0 6px}}
+.ok{{color:var(--acc);font-weight:700}}
+.url{{display:flex;gap:8px;margin:14px 0}}
+code{{flex:1;min-width:0;overflow-wrap:anywhere;direction:ltr;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:16px}}
+button{{font:inherit;border-radius:12px;border:1px solid var(--acc);background:var(--acc);color:#fff;padding:0 16px;cursor:pointer}}
+ol{{padding-inline-start:22px}} a{{color:var(--acc)}} .mut{{color:var(--mut);font-size:15px}}
+</style></head><body><main>
+<h1>کوردیی پەتی</h1>
+<p class="ok">✓ ئەم بەستەرە کار دەکات.</p>
+<p>ئەم بەستەرە بۆ Claude و ChatGPTیە، نەک بۆ وێبگەڕ. لە وێبگەڕدا هیچی تێدا نییە؛ لە Claudeدا زیادی بکە:</p>
+<div class="url"><code id="u">{base}/mcp</code><button onclick="navigator.clipboard.writeText(document.getElementById('u').textContent).then(()=>this.textContent='✓')">لەبەرگرتنەوە</button></div>
+<ol>
+<li>لە claude.ai بڕۆ بۆ <b>Settings ← Connectors</b>.</li>
+<li><b>Add custom connector</b> هەڵبژێرە.</li>
+<li>ناو: <b>کوردیی پەتی</b>، بەستەر: ئەوەی سەرەوە. وشەی نهێنی پێویست نییە.</li>
+<li><b>Add</b> هەڵبژێرە. دوای ئەوە بە Claude بڵێ: «بە کوردیی پەتی بنووسە».</li>
+</ol>
+<p class="mut">ChatGPT: Settings ← Apps &amp; Connectors ← Advanced ← Developer mode ← Create. ڕێنماییی تەواو: <a href="/docs.html">docs</a></p>
+</main></body></html>
+"""
+
+
 # ---- web checker: /check.html sends the text and gets every issue with its position and fixes ----
 WEB_MAX_CHARS = 20000
 WEB_MAX_ISSUES = 300
@@ -469,6 +501,11 @@ class handler(BaseHTTPRequestHandler):
         if path == "/review/words":
             return self._send(200, json.dumps(review_words(), ensure_ascii=False).encode())
         if path.rstrip("/") == "/mcp":
+            accept = self.headers.get("Accept", "")
+            # A person who opens the link in a browser gets a short guide, not an error.
+            # MCP clients ask for text/event-stream and still get 405 (no server-initiated stream).
+            if "text/html" in accept and "text/event-stream" not in accept:
+                return self._send(200, MCP_PAGE.format(base=self._base()).encode(), "text/html")
             return self._send(405, b'{"error":"Use POST for MCP"}')
         # No auth: OAuth discovery (/.well-known/...) and unknown paths must 404,
         # otherwise clients try to register with a login service that does not exist.
