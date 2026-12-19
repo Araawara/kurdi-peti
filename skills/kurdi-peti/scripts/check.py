@@ -188,7 +188,7 @@ def main():
         for name, issues in report.items():
             for i in issues:
                 print(f"{name}:{i['line']}:{i['col']}  [{i['kind']}] «{i['word']}»  {i['message']}")
-        print(f"\nکۆی گشتی: {errors} هەڵە، {hints} پێشنیار." if report else "✓ هیچ کێشەیەک نەدۆزرایەوە. دەقەکە کوردیی پەتییە.")
+        print(f"\nکۆی گشتی: {errors} هەڵەی پیت/وشەی دیاریکراو، {hints} پێشنیاری پێداچوونەوە." if report else "✓ هیچ وشەیەک لە لیستی پشکنەرەکەدا نەدۆزرایەوە؛ ئەمە بەڵگەی ١٠٠٪ پەتیبوونی دەقەکە نییە.")
     sys.exit(1 if errors else 0)
 
 
