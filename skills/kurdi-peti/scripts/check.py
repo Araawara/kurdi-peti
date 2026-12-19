@@ -69,6 +69,7 @@ TEXT_EXT = {
 SKIP_DIRS = {".git", "node_modules", "dist", "build", "__pycache__", ".venv", "venv", ".next"}
 SKIP_FILES = {"glossary.json", "glossary.md"}
 IGNORE_MARK = "kurdi-peti-ignore"  # ignores this line; -start / -end ignore a block
+PROPER_NAME_ALLOWLIST = {"میلان"}  # city name; same spelling as an Arabic common noun
 
 
 def load_glossary(path=None):
