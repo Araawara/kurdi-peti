@@ -55,7 +55,7 @@
     {"loan": "تاریخ", "variants": [], "origin": "ar", "pure": ["مێژوو", "ڕێکەوت"], "level": "core", "note": "مێژوو = history، ڕێکەوت = date", "en": ["history", "date"], "de": ["Geschichte", "Datum"]},
     {"loan": "مودیر", "variants": [], "origin": "ar", "pure": ["بەڕێوەبەر"], "level": "core", "en": ["manager", "director"], "de": ["Manager", "Direktor", "Leiter"]},
     {"loan": "عەمەل", "variants": [], "origin": "ar", "pure": ["کار"], "level": "core", "en": ["work", "action", "deed"], "de": ["Arbeit", "Tat", "Handlung"]},
-    {"loan": "زەحمەت", "variants": [], "origin": "ar", "pure": ["ئەستەم", "سەختی", "گرفت"], "level": "core", "review": true, "note": "«ماندووبوون» واتای tiredness/fatigue ـە، نەک difficult/hard؛ بەپێی ڕستە «ئەستەم»، «سەختی» یان «گرفت» بەکاربهێنە.", "en": ["difficult", "hard", "trouble"], "de": ["schwierig", "schwer", "Mühe"]},
+    {"loan": "زەحمەت", "variants": [], "origin": "ar", "pure": ["ئەستەم", "ئاسان نییە"], "level": "core", "review": true,  "note": "«ماندووبوون» واتای tiredness/fatigue ـە، نەک difficult/hard. بەپێی ڕستە «ئەستەم» یان «ئاسان نییە» بەکاربهێنە.", "en": ["difficult", "hard", "trouble"], "de": ["schwierig", "schwer", "Mühe"]},
     {"loan": "ساعەت", "variants": ["سەعات"], "origin": "ar", "pure": ["کاتژمێر"], "level": "core", "en": ["hour", "clock", "watch"], "de": ["Stunde", "Uhr"]},
     {"loan": "دەقیقە", "variants": [], "origin": "ar", "pure": ["خولەک"], "level": "core", "en": ["minute"], "de": ["Minute"]},
     {"loan": "سانیە", "variants": [], "origin": "ar", "pure": ["چرکە"], "level": "core", "en": ["second"], "de": ["Sekunde"]},
