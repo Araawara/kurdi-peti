@@ -116,6 +116,8 @@ def check_text(text, entries):
         taken = set()
         for rx, e in entries:
             for m in rx.finditer(line):
+                if m.group() in PROPER_NAME_ALLOWLIST:
+                    continue
                 if m.start() in taken:
                     continue
                 taken.add(m.start())
