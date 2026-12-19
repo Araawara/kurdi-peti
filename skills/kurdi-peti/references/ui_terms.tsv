@@ -171,7 +171,7 @@ by last visited	بەپێی دووا سەردانیکراو	firefox
 by most visited	بەپێی زۆرترین سەردانکراو	firefox
 by site	بەپێی ماڵپەڕ	firefox
 bytes	بایت	firefox
-cache	حەشارگە (کاش)	firefox
+cache	حەشارگە	firefox
 cached web content	ناوەڕۆکی وێبی حەشاردراو	firefox
 camera	کامێرا	firefox
 cancel	هەڵوەشاندنەوە	kurdi-peti
@@ -339,7 +339,7 @@ dictionaries	فەرهەنگ	firefox
 dimensions	قەبارەکان	firefox
 disable	ناچالاک	firefox
 disable cache	حەشارگە ناچالاک بکە	firefox
-disable ciphers	شیفرەکردن ناچالاک بکە	firefox
+disable ciphers	نهێننووسی ناچالاک بکە	firefox
 disable extension	پێوەکراو ناچالاک بکە	firefox
 disable in private browsing	ناچالاک کردنی لە گەڕانی تایبەت	firefox
 disable private browsing	گەڕانی تایبەت ناچالاک بکە	firefox
@@ -431,7 +431,7 @@ fewer settings	ڕێکخستنی کەمتر	firefox
 file	پەڕگە	kurdi-peti
 file moved or missing	پەڕگە گوازراوەتەوە یان بوونی نەماوە	firefox
 file name	ناوی پەڕگە	firefox
-file name to backup	ناوی پەڕگە بۆ پاڵپشتی (باکئەپ)	firefox
+file name to backup	ناوی پەڕگە بۆ پاشەکەوتکردن	firefox
 file not found	پەڕگە نەدۆزرایەوە	firefox
 file size	قەبارەی پەڕگە	firefox
 files and applications	پەڕگەکان و داوانامەکان	firefox
@@ -524,7 +524,7 @@ icon	وێنۆچکە	firefox
 image	وێنە	firefox
 image files	پەڕگەکانی وێنە	firefox
 import	هێنان	firefox
-import and backup	هێنان و پاڵپشتی (باکئەپ)	firefox
+import and backup	هێنان و پاشەکەوتکردن	firefox
 import bookmarks file	هاوردەکردنی پەڕگەی دڵخوازەکان	firefox
 import from a file	هێنان لە پەڕگەوە	firefox
 import from another browser	هێنان لە وێبگەڕی ترەوە	firefox
@@ -608,7 +608,7 @@ legacy extensions	زیادکراوە کۆنەکان	firefox
 legal	یاسایی	firefox
 letter	نامە	firefox
 let’s go!	با بڕۆین!	firefox
-library	کتێبخانە	firefox
+library	پەڕتووکخانە	firefox
 license information	زانیارییەکانی ڕێگەپێدان	firefox
 licensing information	زانیارییەکانی ڕێگەپێدان	firefox
 light	ڕوون	firefox
@@ -1010,8 +1010,8 @@ right header	سەرپەڕی ڕاست	firefox
 rio de janeiro	ڕیۆ دێ ژانێرۆ	firefox
 riyadh	ڕیاز	firefox
 rome	ڕۆما	firefox
-rotate clockwise	ئاڕاستەی میلی کاتژمێر	firefox
-rotate counterclockwise	پێچەوانەی میلی کاتژمێر	firefox
+rotate clockwise	ئاڕاستەی کاتژمێر	firefox
+rotate counterclockwise	پێچەوانەی ئاڕاستەی کاتژمێر	firefox
 run in private windows	لە پەنجەرەیەکی تایبەت بیکەرەوە	firefox
 safe browsing!	گەڕانێکی پارێزراو!	firefox
 safe mode	دۆخی پارێزراو	firefox
@@ -1089,7 +1089,7 @@ send notifications	ئاگانامە بنێرە	firefox
 send this item to	ئەم بڕگەیە بنێرە بۆ	firefox
 send to all devices	بینێرە بۆ هەموو ئامێرەکان	firefox
 seoul	سیئۆل	firefox
-separate tags with commas	تاگەکان جیابکەرەوە بە کۆما	firefox
+separate tags with commas	نیشانەکان بە کۆما لێک جیا بکەرەوە	firefox
 separator	جیاکەرەوە	firefox
 serial number	ژمارەی زنجیرە	firefox
 server	ڕاژەکار	kurdi-peti
@@ -1117,7 +1117,7 @@ show all downloads	هەموو داگرتنەکان پیشان بدە	firefox
 show all extensions	هەمووی پێوەکراوەکان پیشان بدە	firefox
 show all history	هەموو مێژووی کار پیشان بدە	firefox
 show all tabs	هەموو بازدەرەکان پیشان بدە	firefox
-show all tags	هەموو تاگەکان پیشان بدە	firefox
+show all tags	هەموو نیشانەکان پیشان بدە	firefox
 show columns	ستوونەکان پیشان بدە	firefox
 show controls	دەستپێگەشتن پیشان بدە	firefox
 show editor when saving	دەستکاریکەر پیشان بدە کاتێک پاشەکەوتی دەکەیت	firefox
@@ -1158,7 +1158,7 @@ sort by added	ڕێکخستن بە پێی زیادکردن	firefox
 sort by last modified	ڕێکخستن بە پێی دووا دەستکاریکردن	firefox
 sort by location	ڕێکخستن بەپێی شوێن	firefox
 sort by name	بەپێی ناو	firefox
-sort by tags	ڕێکخستن بە پێی تاگ	firefox
+sort by tags	بەپێی نیشانەکان ڕیزبەندی بکە	firefox
 sort by visit count	ڕێکخستن بەپێی ژمارەی سەردانیکردن	firefox
 space	بۆشایی	firefox
 span	بستێک	firefox
@@ -1216,7 +1216,7 @@ tablet mode enabled	دۆخی تاتەبژمێر چالاکە	firefox
 tablets	تاتەبژمێرەکان	firefox
 tabs	بازدەرەکان	firefox
 tabs received	بازدەرەکان گەیشتن	firefox
-tags	تاگەکان	firefox
+tags	نیشانەکان	firefox
 taipei	تایپێ	firefox
 tamil	تەمیل	firefox
 task	ئەرک	kurdi-peti
