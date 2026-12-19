@@ -17,16 +17,16 @@ english	kurdish	source
 (not stored)	(هەڵنەگیراوە )	firefox
 (unknown)	(نەزانراو)	firefox
 (unverified)	(نەسەلمێندراوە)	firefox
-(whole words only)	(تەنها هەموو پیتەکان)	firefox
+(whole words only)	(تەنها وشەی تەواو)	firefox
 24 hours	24 کاژێر	firefox
 360 secure browser	وێبگەڕی پارێزراوی ٣٦٠	firefox
 [folder name]	[ناوی بوخچە]	firefox
 a few seconds left	چەند چرکەیەک ماوە	firefox
 about	دەربارە	kurdi-peti
-about about	دەربارە دەربارە	firefox
-about profiles	دەربارەی پەڕە کەسیەکان	firefox
+about about	دەربارەی «دەربارە»	firefox
+about profiles	دەربارەی ناسنامە کەسییەکان	firefox
 access virtual reality devices	چوونەناوی ئامێرەکانی ڕاستی گریمانەیی	firefox
-access your location	چوونەناوی شوێنەکەت	firefox
+access your location	ڕێگە بە دەستگەیشتن بە شوێنت بدە	firefox
 account	هەژمار	kurdi-peti
 account not verified	هەژمار نە سەلمێندراوە	firefox
 action	کردار	firefox
@@ -35,9 +35,9 @@ activated	چالاک کراوە	firefox
 active	چالاکە	firefox
 active logins	چوونەژوورەوەی چالاک	firefox
 active studies	خوێندنی چالاک	firefox
-actual size	قەبارەی ڕاستی	firefox
+actual size	قەبارەی ڕاستەقینە	firefox
 add	زیادکردن	kurdi-peti
-add application	داوانامە زیاد بکە	firefox
+add application	بەرنامە زیاد بکە	firefox
 add bookmark	دڵخواز زیاد بکە	firefox
 add custom engine	ماتۆڕێکی گەڕانی خوازراو زیادکە	firefox
 add exception	هەڵاوێردی زیادبکە	firefox
@@ -1328,7 +1328,7 @@ use a custom image	بەستەری خوازراو بەکاربێنە	firefox
 use a primary password	بەکارهێنانی وشەی تێپەڕی سەرەکی	firefox
 use autoscrolling	جوڵاندنی خۆکار بەکاربێنە	firefox
 use bookmark	دڵخوازەکان بەکاربێنە	firefox
-use default	بنەڕەت بەکاربەرە	firefox
+use default	بنەڕەت بەکاربهێنە	firefox
 use horizontal scrolling	ناردنی ئاسۆیی بەکاربێنە	firefox
 use other	هیتر بەکاربێنە	firefox
 use smooth scrolling	جوڵاندنی ئاسان بەکاربێنە	firefox
@@ -1374,7 +1374,7 @@ village or township	لادێ یان ناوچە	firefox
 vilnius	ڤیلنیوس	firefox
 virtual reality	ڕاستی گریمانەیی	firefox
 visa	ڤیزا	firefox
-visit	سەردانیبکە	firefox
+visit	سەردانی بکە	firefox
 visit count	ژمارەی سەردانیکردن	firefox
 visited	سەردانیکراو	firefox
 visited links	بەستەری سەردانی کراو	firefox
