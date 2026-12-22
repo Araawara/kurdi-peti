@@ -1,0 +1,16 @@
+نبض||لێدان|core|ar|common
+فحص|فەحس|پشکنین|core|ar|common
+اكتئاب|اکتئاب,ئیکتئاب|خەمۆکی|core|ar|common
+قلق|قەڵەق|نیگەرانی|core|ar|common
+مزمن||درێژخایەن|core|ar|common
+إسعاف|اسعاف,ئیسعاف|فریاگوزاری|core|ar|common
+مسعف||فریاگوزار|core|ar|common
+جرعة|جرعه,جرعە|بڕ|core|ar|common
+عقار|عەقار|دەرمان|core|ar|common
+تورم||ئاوسان|core|ar|common
+إغماء|اغماء,ئیغماء|بێهۆشبوون|core|ar|common
+تحليل|تەحلیل|شیکردنەوە|core|ar|common
+استشاري|ئیستشاری|ڕاوێژکار|core|ar|common
+تمارين|تەمارین|ڕاهێنان|core|ar|common
+غذاء||خۆراک|core|ar|common
+رضيع||شیرەخۆر|core|ar|common

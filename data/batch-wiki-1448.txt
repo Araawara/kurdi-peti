@@ -1,0 +1,8 @@
+عەزەلە|عەزەلەت|ماسولکە|core|ar|wiki
+مەعلوول||دەرئەنجام|strict|ar|wiki
+موتەعامید||ستوونوار|strict|ar|wiki
+مونحەنا||چەماوە|strict|ar|wiki
+ئیختیزال||کەمکردنەوە|strict|ar|wiki
+بیرکان||گڕکان|core|ar|wiki
+زاحیف||خشۆک|core|ar|wiki
+سەلابە|سولابە|ڕەقی|strict|ar|wiki
