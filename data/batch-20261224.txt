@@ -1,0 +1,10 @@
+نازیر|ناظر|سەرپەرشتیار|core|ar|knowledge
+نومرە|نمرة,نمره|خاڵ|core|tr|knowledge
+نەزەریە|نظرية,نظريه|تیۆری|core|ar|knowledge
+تاموول|تأمل,تامول|بیرکردنەوە|core|ar|knowledge
+ئیکتیساب|اکتساب|بەدەستهێنان|core|ar|knowledge
+ئینجاز|انجاز|دەستکەوت|core|ar|knowledge
+موزوع|موضوع,مەوزوع|بابەت|core|ar|knowledge
+موحەڕیر|محرر|دەستکاریکەر|core|ar|knowledge
+جوودە|جودة|چۆنیەتی|core|ar|knowledge
+دافیع|دافع|پاڵنەر|core|ar|knowledge
