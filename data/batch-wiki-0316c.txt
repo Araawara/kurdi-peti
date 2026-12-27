@@ -1,0 +1,7 @@
+ئینشیتار|انشطار|پچڕان|core|ar|knowledge
+ئینیدماج|اندماج|تێکەڵبوون|core|ar|knowledge
+سائیت|صائت|دەنگدار|core|ar|knowledge
+سامت|صامت|بێدەنگ|core|ar|knowledge
+تەجریبیە|تجریبیة|ئەزموونگەرایی|strict|ar|knowledge
+تەرەشوح|ترشح|نامزەدبوون|core|ar|knowledge
+تەعیین|تعیین|دانان|core|ar|knowledge

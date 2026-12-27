@@ -1,0 +1,11 @@
+تەفکیک|تفكيك|لێکجیاکردنەوە|core|ar|knowledge
+تەجمید|تجميد|بەستنەوە|core|ar|knowledge
+تەقاطوع|تقاطع|هاوبەشی|strict|ar|knowledge
+مەقلووب|مقلوب|پێچەوانە|core|ar|knowledge
+عەزف|عزف|ژەنین|strict|ar|knowledge
+بوزرە|بذرة,بزرە|تۆو|core|ar|knowledge
+نەیزەک|نيزك,نیزەک|ئەستێرەبارین|strict|ar|knowledge
+زووبەعە|زوبعة,زووبعه|گەردەلوول|strict|ar|knowledge
+سەقیع|صقيع,سەقیعی|شەختە|core|ar|knowledge
+تەجویە|تجویة,تجویه|هەڵوەشانەوە|strict|ar|knowledge
+مەحسوول|محصول,مەحسول|بەرهەم|core|ar|knowledge

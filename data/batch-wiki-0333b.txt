@@ -1,0 +1,11 @@
+دیعوا|دعوى|سکاڵا|strict|ar|knowledge
+تەوکیل|توكيل|ڕاسپاردن|strict|ar|knowledge
+نەفاز|نفاذ|جێبەجێبوون|strict|ar|knowledge
+حیقبە|حقبة,حیقبه|سەردەم|core|ar|knowledge
+تەسەفوح|تصفح|گەڕان|strict|ar|knowledge
+جینسییە|جنسية|هاوڵاتیبوون|strict|ar|knowledge
+هەزیمە|هزيمة|شکست|core|ar|knowledge
+مەهرەجان|مهرجان|جەژن|strict|ar|knowledge
+لەوحە|لوحة,لەوحه|وێنە|strict|ar|knowledge
+موعجیزە|معجزة,موعجیزه|پەرجوو|strict|ar|knowledge
+ئوستورە|اسطورة,أسطورة|ئەفسانە|core|ar|knowledge

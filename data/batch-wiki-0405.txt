@@ -1,0 +1,17 @@
+موحەوەر|محور|تەوەر|core|ar|knowledge
+قوتب|قطب|پۆڵ|core|ar|knowledge
+لانیهایە|لا نهایە,لانهایه|بێکۆتایی|strict|ar|knowledge
+شیدە|شدة,شده|تیژی|strict|ar|knowledge
+ئیختیزال|اختزال|کەمکردنەوە|strict|ar|knowledge
+ئیحتیکاک|احتكاك|کشان|core|ar|knowledge
+رابیت|رابط|بەستەر|core|ar|knowledge
+بورکان|بركان|چیای ئاگرین|core|ar|knowledge
+عەتاد|عتاد|ڕەقەکاڵا|strict|ar|knowledge
+ئیشتیقاق|اشتقاق|وشەسازی|strict|ar|knowledge
+قیممە|قمة,قمه|لووتکە|core|ar|knowledge
+موستەعمیل|مستخدم|بەکارهێنەر|core|ar|knowledge
+عاسیفە|عاصفة,عاصفه|ڕەشەبا|core|ar|knowledge
+عەزەلە|عضلة,عضله|ماسولکە|core|ar|knowledge
+مەعکووس|معكوس|پێچەوانە|core|ar|knowledge
+عونوان|عنوان|ناونیشان|core|ar|knowledge
+واقیعیەت|واقعیة,واقعیه|ڕاستگەری|strict|ar|knowledge
