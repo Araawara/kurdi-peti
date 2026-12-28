@@ -1,0 +1,64 @@
+عەتل|عطل|تێکچوون|core|ar|knowledge
+تەجاهول|تجاهل|پشتگوێخستن|core|ar|knowledge
+ساینئەپ|ساین ئەپ|خۆتۆمارکردن|core|en|knowledge
+ساینئین|ساین ئین|چوونەژوورەوە|core|en|knowledge
+وینڈۆ|وینداو|پەنجەرە|core|en|knowledge
+ستاتس||دۆخ|core|en|knowledge
+سابسکرایب||بەشداربوون|core|en|knowledge
+دۆونلۆد|داونلۆد|داگرتن|core|en|knowledge
+سکرین||پەردە|core|en|knowledge
+ئایکۆن||وێنۆچکە|core|en|knowledge
+هۆمپەیج|هۆم پەیج|لاپەڕەی سەرەکی|core|en|knowledge
+فرەیمۆرک|فریمۆرک|چوارچێوە|core|en|knowledge
+دەیتابەیس|دەیتا بەیس|داتاکۆگا|core|en|knowledge
+سۆرسکۆد|سۆرس کۆد|کۆدی سەرچاوە|core|en|knowledge
+ڕیپۆزیتۆری||کۆگا|core|en|knowledge
+برانچ||لق|core|en|knowledge
+مێرج||تێکەڵکردن|core|en|knowledge
+کلۆون|کلون|لەبەرگرتنەوە|core|en|knowledge
+فۆرک||لقکردنەوە|core|en|knowledge
+ترانسفۆرم||گۆڕین|core|en|knowledge
+ئینهانس||باشترکردن|core|en|knowledge
+کۆمپرێس||پەستاندن|core|en|knowledge
+ئێکسترکت||دەرهێنان|core|en|knowledge
+کۆنڤێرت||گۆڕین|core|en|knowledge
+گەیم|گەیمی|یاری|core|en|knowledge
+پلەیەر||یاریزان|core|en|knowledge
+ستریم|ستریمینگ|ڕاستەوخۆ|core|en|knowledge
+ئاوتبۆکس|ئاوت بۆکس|ناردراوەکان|core|en|knowledge
+پەبلیش||بڵاوکردنەوە|core|en|knowledge
+سکیجوول|سکیجول|خشتەکردن|core|en|knowledge
+ڕیمایندەر||بیرخەرەوە|core|en|knowledge
+دێدلاین|دیدلاین|کۆتایی کات|core|en|knowledge
+فیدباک||تێبینی|core|en|knowledge
+چارجینگ||بارگرتن|core|en|knowledge
+سێلفی||خۆوێنە|core|en|knowledge
+فلتەر|فیلتەر|پاڵاوتن|core|en|knowledge
+ئیفێکت|ئێفێکت|کاریگەری|core|en|knowledge
+ڤایرال||باوبوونەوە|core|en|knowledge
+ئینفلوئێنسەر||کاریگەر|core|en|knowledge
+سابمیت||پێشکەشکردن|core|en|knowledge
+کۆنفێرم||دڵنیاکردنەوە|core|en|knowledge
+ڕیجێکت||ڕەتکردنەوە|core|en|knowledge
+ئەپروڤ||پەسەندکردن|core|en|knowledge
+ئیگنۆر||پشتگوێخستن|core|en|knowledge
+ئۆرگنایز||ڕێکخستن|core|en|knowledge
+دیزاین||نەخشەسازی|core|en|knowledge
+کریەیت||دروستکردن|core|en|knowledge
+ئەدیت||دەستکاریکردن|core|en|knowledge
+موڤ||گواستنەوە|core|en|knowledge
+ڕیمووڤ||لابردن|core|en|knowledge
+ئەرەنج||ڕیزبەندکردن|core|en|knowledge
+سۆرت||ڕیزکردن|core|en|knowledge
+فایند||دۆزینەوە|core|en|knowledge
+ڕیپلەیس||جێگۆڕکێ|core|en|knowledge
+ئیمپلیمێنت||جێبەجێکردن|core|en|knowledge
+جۆین|جاین|بەشداریکردن|core|en|knowledge
+لیڤ||جێهێشتن|core|en|knowledge
+کۆنێکت||پەیوەستبوون|core|en|knowledge
+دیسکۆنێکت||پچڕان|core|en|knowledge
+پەیر|پەیرینگ|جووتکردن|core|en|knowledge
+سکان||پشکنین|core|en|knowledge
+پرینت||چاپکردن|core|en|knowledge
+سەیڤ||پاشەکەوتکردن|core|en|knowledge
+لۆد|لۆدینگ|بارکردنەوە|core|en|knowledge
