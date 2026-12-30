@@ -1,0 +1,7 @@
+وادی|وادي|دۆڵ|core|ar|knowledge
+خەسارە|خسارة|زیان|core|ar|knowledge
+ئیحتیکار|احتكار|یەکدەستی|core|ar|knowledge
+موازەنە|موازنة|هاوسەنگی|core|ar|knowledge
+لانیهایی|لا نهائي,لا نیهایی|بێسنوور|strict|ar|knowledge
+وەکیل|وكیل|نوێنەر|core|ar|knowledge
+ئەسەری|أثري,اثري|شوێنەواری|core|ar|knowledge
